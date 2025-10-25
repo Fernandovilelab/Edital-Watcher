@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html  lang="pt-br" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# ">
+  <head>
+    <meta charset="utf-8" />
+<link rel="canonical" href="https://brazil.unfpa.org/pt-br" />
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="twitter:site" content="@UNFPA" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:url" content="https://brazil.unfpa.org/home" />
+<meta name="twitter:title" content="" />
+<meta name="twitter:image" content="https://brazil.unfpa.org/sites/default/files/homepg_banner_images/home_1920x586_oficinadefoto_dsc_1629.png" />
+<meta name="twitter:description" content="In UNFPA Brazil and around the world, UNFPA, the United Nations sexual and reproductive health agency, works to ensure that every pregnancy is wanted, every childbirth is safe and every young person&#039;s potential is fulfilled" />
+<meta property="fb:app_id" content="2280985865254142" />
+<meta property="og:description" content="In UNFPA Brazil and around the world, UNFPA, the United Nations sexual and reproductive health agency, works to ensure that every pregnancy is wanted, every childbirth is safe and every young person&#039;s potential is fulfilled" />
+<meta property="og:image:url" content="https://brazil.unfpa.org/sites/default/files/homepg_banner_images/home_1920x586_oficinadefoto_dsc_1629.png" />
+<meta property="og:image:height" content="628" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image" content="https://brazil.unfpa.org/sites/default/files/homepg_banner_images/home_1920x586_oficinadefoto_dsc_1629.png" />
+<meta property="og:title" content="" />
+<meta property="og:url" content="https://brazil.unfpa.org/home" />
+<meta property="og:type" content="article" />
+<meta property="og:updated_time" content="1761349266" />
+<meta property="og:locale" content="pt-br_PT-BR" />
+<meta property="og:site_name" content="UNFPA Brasil" />
+<meta name="description" content="In UNFPA Brazil and around the world, UNFPA, the United Nations sexual and reproductive health agency, works to ensure that every pregnancy is wanted, every childbirth is safe and every young person&#039;s potential is fulfilled" />
+<link rel="alternate" hreflang="en" href="https://brazil.unfpa.org/en" />
+<link rel="alternate" hreflang="x-default" href="https://brazil.unfpa.org/pt-br" />
+<link rel="alternate" hreflang="pt-br" href="https://brazil.unfpa.org/pt-br" />
+<link rel="alternate" hreflang="es" href="https://brazil.unfpa.org/es" />
+<link rel="icon" href="/themes/custom/unfpa_offices_lac/unfpa_brazil/favicon.ico" type="image/vnd.microsoft.icon" />
+
+    <title>UNFPA Brazil</title>
+    <link rel="stylesheet" media="all" href="/core/modules/system/css/components/align.module.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/fieldgroup.module.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/container-inline.module.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/clearfix.module.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/details.module.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/hidden.module.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/item-list.module.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/js.module.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/nowrap.module.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/position-container.module.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/reset-appearance.module.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/resize.module.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-counter.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-counters.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-general-info.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/tablesort.module.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/core/modules/views/css/views.module.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/modules/custom/unfpa_offices_general/css/override.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&amp;display=swap" />
+<link rel="stylesheet" media="all" href="https://fonts.googleapis.com/css?family=Almarai:400,700&amp;display=swap&amp;subset=arabic" />
+<link rel="stylesheet" media="all" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+<link rel="stylesheet" media="all" href="/themes/custom/unfpa_offices/css/header.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/themes/custom/unfpa_offices/css/global.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/themes/custom/unfpa_offices/css/footer.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/themes/custom/unfpa_offices/css/override.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="/themes/custom/unfpa_offices/css/translation.css?t4lt3t" />
+<link rel="stylesheet" media="all" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+<link rel="stylesheet" media="all" href="/themes/custom/unfpa_offices/css/home.css?t4lt3t" />
+
+    
+    <link rel="icon" href="themes/custom/unfpa_offices_lac/unfpa_brazil/favicon.ico" type="image/vnd.microsoft.icon" />
+          <!-- Google Tag Manager -->
+      <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-MWG3PS4');</script>
+      <!-- End Google Tag Manager -->
+            <!-- Fundraise Up: world-class checkout experience for serious online fundraising -->
+    <script>(function(w,d,s,n,a){if(!w[n]){var l='call,catch,on,once,set,then,track'.split(','),i,o=function(n){return'function'==typeof n?o.l.push([arguments])&&o:function(){returno.l.push([n,arguments])&&o}},t=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=!0;j.src='https://cdn.fundraiseup.com/widget/'+a;t.parentNode.insertBefore(j,t);o.s=Date.now();o.v=4;o.h=w.location.href;o.l=[];for(i=0;i<7;i++)o[l[i]]=o(l[i]);w[n]=o}})(window,document,'script','FundraiseUp','ACSRWCJP');</script>
+    <!-- End Fundraise Up -->
+  </head>
+  <body class="path-frontpage lang-pt-br">
+          <!-- Google Tag Manager (noscript) -->
+      <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MWG3PS4"
+      height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+      <!-- End Google Tag Manager (noscript) -->
+        
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+      <!-- Content Section starts -->
+  <header class ="">
+  <div class="head_row">
+    <div class="head_row-brand">
+                <div>
+    
+                        <a href="/pt-br" title="Página inicial">
+      <span class="brand-img"><img src="/themes/custom/unfpa_offices_lac/unfpa_brazil/logo.png" alt="UNFPA"></span>
+              <span class="brand-logo">UNFPA no Brasil</span>
+          </a>
+  
+  </div>
+
+            <div class="srch-lang">
+        <div class="srch-fld">
+          <div class="srch-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="44.459" height="46.367" viewBox="0 0 44.459 46.367"
+              class="srch-desk">
+              <path id="Path_1" data-name="Path 1"
+              d="M41.041,45.867,26.44,30.294A17,17,0,1,1,9.882.837a17,17,0,0,1,19.5,26.751L43.959,43.132ZM16.5,3.5A13,13,0,0,0,7.308,25.692,13,13,0,1,0,25.692,7.308,12.916,12.916,0,0,0,16.5,3.5Z"
+              transform="translate(0.5 0.5)" fill="#a7a7a7" />
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="36.35" height="33.476" viewBox="0 0 36.35 33.476"
+              class="cls-mbl">
+              <path id="Path_1" data-name="Path 1"
+                d="M.675-.738,17.5,14.645,34.325-.738,35.675.738,18.982,16,35.675,31.262l-1.35,1.476L17.5,17.355.675,32.738l-1.35-1.476L16.018,16-.675.738Z"
+                transform="translate(0.675 0.738)" fill="#fff" />
+            </svg>
+          </div>
+          <form action="https://brazil.unfpa.org/pt-br/search/content" method="GET" id="views-exposed-form-search-api-solr-page-1" accept-charset="UTF-8" data-once="form-updated" data-drupal-form-fields="edit-search-api-fulltext">
+            <input placeholder="Buscar" data-drupal-selector="edit-search-api-fulltext" type="text" id="edit-search-api-fulltext" name="search_api_fulltext" size="30" maxlength="128" class="form-text form-control">
+          </form>
+        </div>
+        <div id="toggle-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="lang">
+                  
+                </div>
+      </div>
+    </div>
+  </div>
+    <nav class="mainnavs">
+  <ul class="navigation">
+                  <li>
+          <a href="/pt-br">
+            Home
+          </a>
+        </li>
+                                  <li class="has-child">
+            <a href="https://brazil.unfpa.org/pt-br/quem-somos">
+              Quem somos
+            </a>
+            <div class="child-nav">
+              <ul class="child-nav-item">
+                                  <li>
+                    <a href="/pt-br/content/unfpa-no-brasil">
+                      UNFPA no Brasil
+                    </a>
+                  </li>
+                                  <li>
+                    <a href="/pt-br/representante">
+                      Representante e equipe
+                    </a>
+                  </li>
+                                  <li>
+                    <a href="https://lac.unfpa.org/">
+                      América Latina e Caribe
+                    </a>
+                  </li>
+                                  <li>
+                    <a href="https://www.unfpa.org/">
+                      UNFPA Global
+                    </a>
+                  </li>
+                              </ul>
+            </div>
+          </li>
+                                          <li class="has-child">
+            <a href="/pt-br/what-we-do">
+              O que fazemos
+            </a>
+            <div class="child-nav">
+              <ul class="child-nav-item">
+                                  <li>
+                    <a href="/pt-br/topics/sa%C3%BAde-sexual-e-reprodutiva">
+                      Saúde sexual e reprodutiva
+                    </a>
+                  </li>
+                                  <li>
+                    <a href="/pt-br/topics/juventude">
+                      Juventude
+                    </a>
+                  </li>
+                                  <li>
+                    <a href="/pt-br/topics/g%C3%AAnero-ra%C3%A7a-e-etnia">
+                      Igualdade de gênero
+                    </a>
+                  </li>
+                                  <li>
+                    <a href="/pt-br/topics/populacao">
+                      População
+                    </a>
+                  </li>
+                                  <li>
+                    <a href="https://brazil.unfpa.org/pt-br/topics/coopera%C3%A7%C3%A3o-sul-sul">
+                      Cooperação Sul-Sul
+                    </a>
+                  </li>
+                                  <li>
+                    <a href="https://brazil.unfpa.org/pt-br/topics/emerg%C3%AAncias-e-resposta-humanit%C3%A1ria">
+                      Emergências
+                    </a>
+                  </li>
+                                  <li>
+                    <a href="https://brazil.unfpa.org/pt-br/topics/medicamentos-e-insumos">
+                      Medicamentos e Insumos
+                    </a>
+                  </li>
+                              </ul>
+            </div>
+          </li>
+                                          <li class="has-child">
+            <a href="/pt-br/news">
+               Últimas notícias
+            </a>
+            <div class="child-nav">
+              <ul class="child-nav-item">
+                                  <li>
+                    <a href="/pt-br/news">
+                      Notícias
+                    </a>
+                  </li>
+                                  <li>
+                    <a href="/pt-br/campaigns">
+                      Campanhas
+                    </a>
+                  </li>
+                                  <li>
+                    <a href="/pt-br/publications">
+                      Publicações
+                    </a>
+                  </li>
+                                  <li>
+                    <a href="/pt-br/multimedia">
+                      Multimídia
+                    </a>
+                  </li>
+                                  <li>
+                    <a href="/pt-br/events">
+                      Eventos
+                    </a>
+                  </li>
+                              </ul>
+            </div>
+          </li>
+                                <li>
+          <a href="https://www.unfpa.org/data/BR">
+            Dados
+          </a>
+        </li>
+            </ul>
+  <div class="act-buttons">
+    <a href="https://www.unfpa.org/pt/donate/srh" class="btn-dnt" target="_blank">
+      <span>
+        Faça a sua doação
+      </span>
+      <span class="icn">
+        <img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon_donate.svg" alt="Faça a sua doação"></span>
+      </a>
+    </div>
+  </nav>
+                                            <div class="mbchild-l1" id="fc1">
+        <div class="go-back">
+          <i><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon-goback.svg" alt="Go Back"></i>
+          <span>Go Back</span>
+        </div>
+        <div class="links-wrap">
+          <span class="title-pr">Home</span>
+          <ul class="links-l3">
+                      </ul>
+        </div>
+        <div class="mbl-action">
+          <a href="https://www.unfpa.org/pt/donate/srh" class="btn action btn-dnt" target="_blank"><span>Faça a sua doação</span><span class="icn"><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon_donate.svg" alt="Faça a sua doação"></span></a>
+        </div>
+      </div>
+                <div class="mbchild-l1" id="fc2">
+        <div class="go-back">
+          <i><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon-goback.svg" alt="Go Back"></i>
+          <span>Go Back</span>
+        </div>
+        <div class="links-wrap">
+          <span class="title-pr">Quem somos</span>
+          <ul class="links-l3">
+                          <li><a href="/pt-br/content/unfpa-no-brasil">UNFPA no Brasil</a></li>
+                          <li><a href="/pt-br/representante">Representante e equipe</a></li>
+                          <li><a href="https://lac.unfpa.org/">América Latina e Caribe</a></li>
+                          <li><a href="https://www.unfpa.org/">UNFPA Global</a></li>
+                      </ul>
+        </div>
+        <div class="mbl-action">
+          <a href="https://www.unfpa.org/pt/donate/srh" class="btn action btn-dnt" target="_blank"><span>Faça a sua doação</span><span class="icn"><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon_donate.svg" alt="Faça a sua doação"></span></a>
+        </div>
+      </div>
+                <div class="mbchild-l1" id="fc3">
+        <div class="go-back">
+          <i><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon-goback.svg" alt="Go Back"></i>
+          <span>Go Back</span>
+        </div>
+        <div class="links-wrap">
+          <span class="title-pr">O que fazemos</span>
+          <ul class="links-l3">
+                          <li><a href="/pt-br/topics/sa%C3%BAde-sexual-e-reprodutiva">Saúde sexual e reprodutiva</a></li>
+                          <li><a href="/pt-br/topics/juventude">Juventude</a></li>
+                          <li><a href="/pt-br/topics/g%C3%AAnero-ra%C3%A7a-e-etnia">Igualdade de gênero</a></li>
+                          <li><a href="/pt-br/topics/populacao">População</a></li>
+                          <li><a href="https://brazil.unfpa.org/pt-br/topics/coopera%C3%A7%C3%A3o-sul-sul">Cooperação Sul-Sul</a></li>
+                          <li><a href="https://brazil.unfpa.org/pt-br/topics/emerg%C3%AAncias-e-resposta-humanit%C3%A1ria">Emergências</a></li>
+                          <li><a href="https://brazil.unfpa.org/pt-br/topics/medicamentos-e-insumos">Medicamentos e Insumos</a></li>
+                      </ul>
+        </div>
+        <div class="mbl-action">
+          <a href="https://www.unfpa.org/pt/donate/srh" class="btn action btn-dnt" target="_blank"><span>Faça a sua doação</span><span class="icn"><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon_donate.svg" alt="Faça a sua doação"></span></a>
+        </div>
+      </div>
+                <div class="mbchild-l1" id="fc4">
+        <div class="go-back">
+          <i><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon-goback.svg" alt="Go Back"></i>
+          <span>Go Back</span>
+        </div>
+        <div class="links-wrap">
+          <span class="title-pr"> Últimas notícias</span>
+          <ul class="links-l3">
+                          <li><a href="/pt-br/news">Notícias</a></li>
+                          <li><a href="/pt-br/campaigns">Campanhas</a></li>
+                          <li><a href="/pt-br/publications">Publicações</a></li>
+                          <li><a href="/pt-br/multimedia">Multimídia</a></li>
+                          <li><a href="/pt-br/events">Eventos</a></li>
+                      </ul>
+        </div>
+        <div class="mbl-action">
+          <a href="https://www.unfpa.org/pt/donate/srh" class="btn action btn-dnt" target="_blank"><span>Faça a sua doação</span><span class="icn"><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon_donate.svg" alt="Faça a sua doação"></span></a>
+        </div>
+      </div>
+                <div class="mbchild-l1" id="fc5">
+        <div class="go-back">
+          <i><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon-goback.svg" alt="Go Back"></i>
+          <span>Go Back</span>
+        </div>
+        <div class="links-wrap">
+          <span class="title-pr">Dados</span>
+          <ul class="links-l3">
+                      </ul>
+        </div>
+        <div class="mbl-action">
+          <a href="https://www.unfpa.org/pt/donate/srh" class="btn action btn-dnt" target="_blank"><span>Faça a sua doação</span><span class="icn"><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon_donate.svg" alt="Faça a sua doação"></span></a>
+        </div>
+      </div>
+        <div class="nav-mobile">
+      <ul class="nav-mb">
+                              <li><a href="/pt-br">Home</a></li>
+                                        <li class="child-l1"><a href="https://brazil.unfpa.org/pt-br/quem-somos">Quem somos</a>
+              <a href="#fc2" class="child-links" data-ref="fc2"><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon-arrow-nxt-white.svg" alt="Seguinte"></a>
+            </li>
+                                        <li class="child-l1"><a href="/pt-br/what-we-do">O que fazemos</a>
+              <a href="#fc3" class="child-links" data-ref="fc3"><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon-arrow-nxt-white.svg" alt="Seguinte"></a>
+            </li>
+                                        <li class="child-l1"><a href="/pt-br/news"> Últimas notícias</a>
+              <a href="#fc4" class="child-links" data-ref="fc4"><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon-arrow-nxt-white.svg" alt="Seguinte"></a>
+            </li>
+                                        <li><a href="https://www.unfpa.org/data/BR">Dados</a></li>
+                        </ul>
+      <div class="mbl-action">
+        <a href="https://www.unfpa.org/pt/donate/srh" class="btn action btn-dnt" target="_blank"><span>Faça a sua doação</span><span class="icn"><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon_donate.svg" alt="Faça a sua doação"></span></a>
+              </div>
+    </div><!-- Mobile Navigation end-->
+  </header>
+
+
+</header>
+  <!-- Search Wraper -->
+  <div class="search-wrap">
+    <div class="field-group">
+      <div class="mb-srch-fld">
+        <div class="srch-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="44.459" height="46.367" viewBox="0 0 44.459 46.367">
+            <path id="Path_1" data-name="Path 1"
+              d="M41.041,45.867,26.44,30.294A17,17,0,1,1,9.882.837a17,17,0,0,1,19.5,26.751L43.959,43.132ZM16.5,3.5A13,13,0,0,0,7.308,25.692,13,13,0,1,0,25.692,7.308,12.916,12.916,0,0,0,16.5,3.5Z"
+              transform="translate(0.5 0.5)" fill="#a7a7a7" />
+          </svg>
+        </div>
+        <div class="search-form-wrapper">
+          <div action="" autocomplete="on" class="search-form">
+            <form action="https://brazil.unfpa.org/pt-br/search/content" method="GET">
+              <input placeholder="Buscar" data-drupal-selector="edit-search-api-fulltext" type="text" id="edit-search-api-fulltext--2" name="search_api_fulltext" size="30" maxlength="128" class="form-text">
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container-f">
+      <div>
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+  </div>
+
+            <div>
+    <div id="block-unfpa-brazil-page-title" class="custom-page-title">
+  
+    
+      
+  <h1>Página inicial</h1>
+
+
+  </div>
+							<!-- Parallax Banner -->
+	<section class="hero-image">
+		<picture>
+			<source media="(max-width: 575px)" srcset="https://brazil.unfpa.org/sites/default/files/styles/webp/public/homepg_banner_images/home_414x580_oficinadefoto_dsc_1629.png.webp?itok=4pKgUvLG"/>
+			<source media="(max-width: 820px)" srcset="https://brazil.unfpa.org/sites/default/files/styles/webp/public/homepg_banner_images/home_1920x586_oficinadefoto_dsc_1629.png.webp?itok=SC00LWbt"/>
+			<source media="(max-width: 1024px) and (orientation: portrait)" srcset="https://brazil.unfpa.org/sites/default/files/styles/webp/public/homepg_banner_images/home_1920x586_oficinadefoto_dsc_1629.png.webp?itok=SC00LWbt">
+			<source media="(min-width: 821px)" srcset="https://brazil.unfpa.org/sites/default/files/styles/webp/public/homepg_banner_images/home_1920x586_oficinadefoto_dsc_1629.png.webp?itok=SC00LWbt"/>
+			<img src="https://brazil.unfpa.org/sites/default/files/styles/webp/public/homepg_banner_images/home_1920x586_oficinadefoto_dsc_1629.png.webp?itok=SC00LWbt" alt="Garantir direitos e escolhas para todos" data-speed="" class="">
+		</picture>
+		<div class="hero-text">
+			<h2>Garantir direitos e escolhas para todos</h2>
+					</div>
+	</section>
+<div class="container-f">
+	<section class="pad-t-b level2">
+    <div class="container-sig">
+      <h2>Notícias</h2>
+      <div class="ct-card-group colm-3">
+                                            <div class="displayCard">
+                <div class="displayCard__image">
+                  <a href="/pt-br/news/em-bras%C3%ADlia-pa%C3%ADses-da-am%C3%A9rica-latina-e-caribe-se-comprometem-avan%C3%A7ar-na-preven%C3%A7%C3%A3o-da-gravidez">
+                    <img src="https://brazil.unfpa.org/sites/default/files/styles/webp/public/news/2025-10/Foto%20evento%20Futuro%20Sustent%C3%A1vel.png.webp?itok=5fmugGtW" alt="Em Brasília, países da América Latina e Caribe se comprometem a avançar na prevenção da gravidez na adolescência" title="Em Brasília, países da América Latina e Caribe se comprometem a avançar na prevenção da gravidez na adolescência">
+                  </a>
+                </div>
+                <div class="displayCard__details">
+                  <div class="displayCard__details--body">
+                    <div class="info">
+                                              <p class="content-type">Notícias</p>
+                                            <p class="date">21 Outubro 2025</p>
+                    </div>
+                    <h4 class="card-title">
+                      <a href="/pt-br/news/em-bras%C3%ADlia-pa%C3%ADses-da-am%C3%A9rica-latina-e-caribe-se-comprometem-avan%C3%A7ar-na-preven%C3%A7%C3%A3o-da-gravidez">Em Brasília, países da América Latina e Caribe se comprometem a avançar na prevenção da gravidez na adolescência</a>
+                    </h4>
+                    <p>Brasília sedia reuniões sub-regionais e regional que reúnem governos e organismos internacionais para acelerar avanços e reduzir desigualdades</p>
+                    <a href="/pt-br/news/em-bras%C3%ADlia-pa%C3%ADses-da-am%C3%A9rica-latina-e-caribe-se-comprometem-avan%C3%A7ar-na-preven%C3%A7%C3%A3o-da-gravidez" class="btn">Leia mais</a>
+                  </div>
+                </div>
+              </div>
+                                                                  <div class="ct-card">
+                <div class="ct-card__image">
+                                    <a href="/pt-br/futuro-sustentavel-prevencao-da-gravidez-na-adolescencia-na-america-latina-e-caribe">
+                    <img src="https://brazil.unfpa.org/sites/default/files/styles/webp/public/conference_feature_image/2025-10/brazil-event-feature_0.png.webp?itok=s6TS-KTl" alt="Futuro Sustentável – Prevenção da Gravidez na Adolescência na América Latina e Caribe" title="Futuro Sustentável – Prevenção da Gravidez na Adolescência na América Latina e Caribe">
+                  </a>
+                </div>
+                <div class="ct-card__details">
+                  <div class="ct-card__details--body">
+                    <div class="info">
+                                              <p class="content-type">Conference</p>
+                                            <p class="date">20 Outubro 2025</p>
+                    </div>
+                    <h5 class="card-title">
+                      <a href="/pt-br/futuro-sustentavel-prevencao-da-gravidez-na-adolescencia-na-america-latina-e-caribe">Futuro Sustentável – Prevenção da Gravidez na Adolescência na América Latina e Caribe</a>
+                    </h5>
+                    <a href="/pt-br/futuro-sustentavel-prevencao-da-gravidez-na-adolescencia-na-america-latina-e-caribe" class="btn">Leia mais</a>
+                  </div>
+                </div>
+              </div>
+                                                                  <div class="ct-card">
+                <div class="ct-card__image">
+                                    <a href="/pt-br/news/dia-internacional-da-menina-11-de-outubro">
+                    <img src="https://brazil.unfpa.org/sites/default/files/styles/webp/public/news/2025-10/Declara%C3%A7%C3%A3o%20ED.png.webp?itok=kqsziFoq" alt="Dia Internacional da Menina - (11 de outubro)" title="Dia Internacional da Menina - (11 de outubro)">
+                  </a>
+                </div>
+                <div class="ct-card__details">
+                  <div class="ct-card__details--body">
+                    <div class="info">
+                                              <p class="content-type">Declarações</p>
+                                            <p class="date">11 Outubro 2025</p>
+                    </div>
+                    <h5 class="card-title">
+                      <a href="/pt-br/news/dia-internacional-da-menina-11-de-outubro">Dia Internacional da Menina - (11 de outubro)</a>
+                    </h5>
+                    <a href="/pt-br/news/dia-internacional-da-menina-11-de-outubro" class="btn">Leia mais</a>
+                  </div>
+                </div>
+              </div>
+                                                                  <div class="ct-card">
+                <div class="ct-card__image">
+                                    <a href="/pt-br/news/oxe-me-respeite-%E2%80%93-nas-escolas-cec%C3%ADlia-e-o-caminho-da-educa%C3%A7%C3%A3o-para-igualdade-de-g%C3%AAnero-0">
+                    <img src="https://brazil.unfpa.org/sites/default/files/styles/webp/public/news/2025-10/Untitled%20design%20%2810%29.png.webp?itok=9Ftp-Iie" alt="Oxe, Me Respeite – nas escolas: Cecília e o caminho da educação para igualdade de gênero" title="Oxe, Me Respeite – nas escolas: Cecília e o caminho da educação para igualdade de gênero">
+                  </a>
+                </div>
+                <div class="ct-card__details">
+                  <div class="ct-card__details--body">
+                    <div class="info">
+                                              <p class="content-type">Notícias</p>
+                                            <p class="date">11 Outubro 2025</p>
+                    </div>
+                    <h5 class="card-title">
+                      <a href="/pt-br/news/oxe-me-respeite-%E2%80%93-nas-escolas-cec%C3%ADlia-e-o-caminho-da-educa%C3%A7%C3%A3o-para-igualdade-de-g%C3%AAnero-0">Oxe, Me Respeite – nas escolas: Cecília e o caminho da educação para igualdade de gênero</a>
+                    </h5>
+                    <a href="/pt-br/news/oxe-me-respeite-%E2%80%93-nas-escolas-cec%C3%ADlia-e-o-caminho-da-educa%C3%A7%C3%A3o-para-igualdade-de-g%C3%AAnero-0" class="btn">Leia mais</a>
+                  </div>
+                </div>
+              </div>
+                                    </div>
+      <a href="https://brazil.unfpa.org//pt-br/latest" class="btn default action mrg-t-b level5 btn-center">Ver mais</a>
+    </div>
+	</section>
+				<section class="pad-t-b level2">
+			<div class="container-sig">
+				<article class="glbl">
+					<h2>Em foco</h2>
+					<div class="card-multisizes swiper multiSlide swiper-initialized swiper-horizontal swiper-backface-hidden">
+						<div class="swiper-wrapper" id="swiper-wrapper-341a1be8ccb44323" aria-live="polite" style="cursor: grab;">
+																																								<div class="swiper-slide multiple cl-5 swiper-slide-next">
+									<a tabindex="-1" href="https://brazil.unfpa.org/pt-br/topics/emerg%C3%AAncias-e-resposta-humanit%C3%A1ria">
+										<img src="https://brazil.unfpa.org/sites/default/files/styles/webp/public/topics/EMD_2836_ErickDau.jpg.webp?itok=eINuBakS" alt="Emergências e resposta humanitária">
+										<div class="title-wrap">
+											<p class="content-type">Tópicos</p>
+											<h5>Emergências e resposta humanitária</h5>
+										</div>
+									</a>
+								</div>
+																																								<div class="swiper-slide multiple cl-5 swiper-slide-next">
+									<a tabindex="-1" href="https://brazil.unfpa.org/pt-br/topics/coopera%C3%A7%C3%A3o-sul-sul">
+										<img src="https://brazil.unfpa.org/sites/default/files/styles/webp/public/topics/EMD_2811_ErickDau.jpg.webp?itok=tBqK2WOa" alt="Cooperação Sul-Sul">
+										<div class="title-wrap">
+											<p class="content-type">Tópicos</p>
+											<h5>Cooperação Sul-Sul</h5>
+										</div>
+									</a>
+								</div>
+													</div>
+						<div class="swiper-pagination"></div>
+						<a href="https://brazil.unfpa.org/pt-br/what-we-do" class="btn default action mrg-t-b level5 btn-center">Ver todos</a>
+					</div>
+				</article>
+			</div>
+		</section>
+									<section class="pad-t-b level2 bg-grey-tint2" id="Events">
+				<div class="views-element-container"><div class="js-view-dom-id-7173efe6d1a2707b664a5c2b2d803c51f5cb050d3e037d90ddda04f9af8b673a container-sig">
+  
+  
+  
+
+  
+  
+  
+  <h2 class="">Trabalhe conosco</h2>
+  <!-- Wrapper for slides -->
+    
+                        
+            
+            <div class="content__list-holder">
+        <div class="content__list-item">
+          <p class="date"><span class="material-icons">calendar_today</span><time datetime="2023-10-11T12:00:00Z">30 Outubro 2025</time></p>
+          <h4><a href="/pt-br/submission/edital-de-fortalecimento-institucional-de-organiza%C3%A7%C3%B5es-da-sociedade-civil-que-atuam-com">Edital de Fortalecimento Institucional de Organizações da Sociedade Civil que Atuam com Juventudes Indígenas na Amazônia Legal</a></h4>
+        </div>
+        <a href="/pt-br/submission/edital-de-fortalecimento-institucional-de-organiza%C3%A7%C3%B5es-da-sociedade-civil-que-atuam-com" class="btn">Leia mais</a>
+      </div>
+    
+                        
+            
+            <div class="content__list-holder">
+        <div class="content__list-item">
+          <p class="date"><span class="material-icons">calendar_today</span><time datetime="2023-10-11T12:00:00Z">26 Outubro 2025</time></p>
+          <h4><a href="/pt-br/vacancies/est%C3%A1gio-em-comunica%C3%A7%C3%A3o-bras%C3%ADliadf-0">Estágio em Comunicação | Brasília/DF</a></h4>
+        </div>
+        <a href="/pt-br/vacancies/est%C3%A1gio-em-comunica%C3%A7%C3%A3o-bras%C3%ADliadf-0" class="btn">Leia mais</a>
+      </div>
+        
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+			</section>
+									</div>
+
+  </div>
+
+      </div>
+  <footer>
+  <div class="container-sig">
+    <div class="cl-brand">
+      <div class="logo">
+        <img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/UNFPA_logo_white.svg" alt="UNFPA">
+      </div>
+              <p>O UNFPA é a agência das Nações Unidas para a saúde sexual e reprodutiva. A nossa missão é criar um mundo em que todas as gestações sejam desejadas, todos os partos sejam seguros e cada jovem alcance seu potencial.</p>
+          </div>
+    <div class="cl-links">
+      <div class="links-item">
+        <p class="title">Saiba mais</p>
+        <div>
+  
+    
+      
+  <ul>
+            <li>
+        <a href="https://www.unfpa.org/">
+          Website Global do UNFPA
+        </a>
+      </li>
+                <li>
+        <a href="/pt-br/vacancies">
+          Trabalhe conosco
+        </a>
+      </li>
+                <li>
+        <a href="/pt-br/contact">
+          Contactos
+        </a>
+      </li>
+                <li>
+        <a href="https://www.unfpa.org/media-contacts">
+          Imprensa
+        </a>
+      </li>
+                <li>
+        <a href="https://web2.unfpa.org/help/hotline.cfm">
+          Denuncie irregularidades
+        </a>
+      </li>
+      </ul>
+
+  </div>
+
+      </div>
+    </div>
+    <div class="cl-social">
+      <p class="title">Siga-nos nas redes sociais</p>
+      <div class="scl-wraper">
+                  <a href="https://www.facebook.com/unfpabrasil/" target="_blank"><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon-fb-ftr.svg" alt="Facebook"></a>
+                          <a href="https://twitter.com/unfpabrasil" target="_blank"><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon-twiiter-ftr.svg" alt="Twitter"></a>
+                          <a href="https://www.youtube.com/channel/UC-bEkUpOJJEOROeubuB67xA" target="_blank"><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon-ytube-ftr.svg" alt="YouTube"></a>
+                          <a href="https://www.instagram.com/unfpabrasil/?hl=en" target="_blank"><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon-instagram-ftr.svg" alt="Instagram"></a>
+                          <a href="https://www.linkedin.com/company/unfpa" target="_blank"><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon-linkedin-ftr.svg" alt="LinkedIn"></a>
+                              </div>
+      <p>Assine nossa newsletter</p>
+      <div class="newsltr-wrp">
+                  <a href="https://www.unfpa.org/sign-up" target="_blank" class="btn default">Inscreva-se
+                </a>
+      </div>
+    </div>
+    <div class="cl-donate">
+      <a href="https://www.unfpa.org/pt/donate/srh" target="_blank" class="btn default">Faça a sua doação
+        <span class="icon-donate"><img src="https://brazil.unfpa.org/themes/custom/unfpa_offices/images/icon_donate-orange.svg" alt="Donate"></span>
+      </a>
+    </div>
+  </div>
+  <div class="rw-copyright">
+    <div class="container-sig">
+      <div class="copy-right">
+        <p>© Todos os direitos reservados. 2025</p>
+      </div>
+      <div class="term-links">
+        <ul>
+          <li><a href="https://www.unfpa.org/terms-use" target="_blank">Termos de uso</a></li>
+          <li>|</li>
+          <li><a href="https://www.unfpa.org/unfpa-privacy-policy" target="_blank">Política de privacidade</a></li>
+          <li>|</li>
+          <li><a href="https://brazil.unfpa.org/pt-br/sitemap">Mapa do site</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+  <!-- ontent Section end -->
+
+
+
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"pt-br\/","currentPath":"home","currentPathIsAdmin":false,"isFront":true,"currentLanguage":"pt-br"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"view_total_count":2,"palestines_base_url":"https:\/\/brazil.unfpa.org","user":{"uid":0,"permissionsHash":"585882355d26e6cfb4497f8a0adbab738050d6650f9e4b71df1a653e1d85dac8"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=3.7.1"></script>
+<script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/sites/default/files/languages/pt-br_e-NEcNV4bqJXWATPKdEG1zTmGT3sJ5M9p4q6TxKEXVw.js?t4lt3t"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=10.3.6"></script>
+<script src="/core/misc/drupal.js?v=10.3.6"></script>
+<script src="/core/misc/drupal.init.js?v=10.3.6"></script>
+<script src="/themes/custom/unfpa_offices/js/global.js?v=1.x"></script>
+<script src="/themes/custom/unfpa_offices/js/nav-scripts.js?v=1.x"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+<script src="/themes/custom/unfpa_offices/js/custom-swiper.js?v=1.x"></script>
+<script src="/themes/custom/unfpa_offices/js/offices.js?v=1.x"></script>
+<script src="/themes/custom/unfpa_offices/js/parallax-cst.js?v=1.x"></script>
+
+  </body>
+</html>

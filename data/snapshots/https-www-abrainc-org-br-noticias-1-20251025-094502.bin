@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <base href="/" />
+    <link rel="stylesheet" href="css/bootstrap/bootstrap.min.css" />
+    <link href="css/site.css" rel="stylesheet" />
+    <link href="_content/Blazored.Toast/blazored-toast.css" rel="stylesheet" />
+    <link href="Abrainc.Front.Blazor.styles.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.0/css/all.css" integrity="sha384-lZN37f5QGtY3VHgisS14W3ExzMWZxybE1SJSEsQp9S+oqd12jhcu+A56Ebc1zFSJ" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/vendor/font-awsome/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="assets/vendor/slick/slick/slick.css" />
+    <link rel="stylesheet" type="text/css" href="assets/vendor/slick/slick/slick-theme.css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/owl.carousel.min.css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/owl.theme.default.css" />
+
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.css">
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+
+    <script type="text/javascript" src="https://d335luupugsy2.cloudfront.net/js/rdstation-forms/stable/rdstation-forms.min.js"></script>
+    
+    <!-- Google Tag Manager -->
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-WMRLJ5H');</script>
+    <!-- End Google Tag Manager -->
+
+    <!--Blazor:{"sequence":1,"type":"server","prerenderId":"ced603b3bced4af0a49be79528169df4","descriptor":"CfDJ8KWIJ9WbpQNOrHD4a6RutSF6Uck6rlEEGAuzQt\u002BKix2rUQSl2kKrCgLf8vnk6AIIiNv\u002Bj40o7qBdAye2SGvR8IKX/9eWvOljjMmK1vXGrSECCG4Hq6WFAprUI6HaH3HsjUr2uUtl4KZaUtHETGX8cEkZjoV7rHiWHG4NeRBthj/Hwp3BArzdSfxZC4z0\u002BJjEgdeIU88HzdFhM9d56XNV8Vg2WNhlq7Vs3c/27d6HjYqKBEQ5R4w0dNxBloRQVQBbdZkXbWkUMdfyw1EKxozTamd9Cn\u002BMSurMfMOSu3z3cLwZfcEXdOZUVH\u002BzEpfYmEgM\u002BP7c6q5vIloLaWOLrGaHFJ\u002BKjXkBZCe2oxYBd\u002BvQUSKr8vrmbV3hNZidyFJjLd6IQjTB1RAuKoaxbIrabGGmRUAjy3htmIMF0hofgy\u002B2FN44"}--><title>Notícias ABRAINC</title><meta name="description" content="Fique por dentro das &#xFA;ltimas not&#xED;cias sobre o mercado imobili&#xE1;rio" />
+
+  <link rel="canonical" />
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:title" content="Estudos e Pesquisas ABRAINC" />
+  <meta property="og:description" content="Fique por dentro das &#xFA;ltimas not&#xED;cias sobre o mercado imobili&#xE1;rio" />
+  <meta property="og:image" content="https://www.abrainc.org.br//assets/images/logo-quem-somos.jpg" /><!--Blazor:{"prerenderId":"ced603b3bced4af0a49be79528169df4"}-->
+    <style>
+        #blazor-error-ui {
+            background: lightyellow;
+            bottom: 0;
+            box-shadow: 0 -1px 2px rgba(0, 0, 0, 0.2);
+            display: none;
+            left: 0;
+            padding: 0.6rem 1.25rem 0.7rem 1.25rem;
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+        }
+
+            #blazor-error-ui .dismiss {
+                cursor: pointer;
+                position: absolute;
+                right: 0.75rem;
+                top: 0.5rem;
+            }
+    </style>
+</head>
+<body>
+    
+<!--Blazor:{"sequence":0,"type":"server","prerenderId":"e49f67c0adb648beb40c012d71eaaec0","descriptor":"CfDJ8KWIJ9WbpQNOrHD4a6RutSHVmwJ3eP/9JjM6\u002BvI/rALQTIQFohqxgydBK\u002BBmDd0dYU8ee5VkKTaSUXH2pgolngewU01M7w1wibY3zFNytaF0drzSO4EKe2x\u002BEfZWrxyOT/t6BaVYVWriT1gTTcEZnGwrpb2qn6YXdAXZrFiO4VNpRuVom7p3ywo4fetdH5l/50DhQgAxgwpZtqEMtXCyb4OrYr96mZtupRpA/O\u002BTka8JbN\u002BNsFukXLk6FxkSNcDPrtCHjix3QdhnsheyeTNpDZTrqjOsOgHgd/xYe3ESrHXUBdi0yDgmiFmzvhQMIivJnlM9qRx1B2c9I7bAFPArta2XdBV/sdc5R/d4HwIpF\u002BlcdywZR3Wfz5SIJBaDiz\u002B7CA=="}-->
+<nav class="navbar navbar-expand-lg custom-nav desk" b-ulbl97hso5><div class="container" b-ulbl97hso5><a class="navbar-brand" href="/" style="width:128px;margin-bottom:5px;" b-ulbl97hso5><img src="assets/images/logo.png" style="width:128px; padding:0;" b-ulbl97hso5></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" b-ulbl97hso5><span class="navbar-toggler-icon" b-ulbl97hso5></span></button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent" b-ulbl97hso5><ul class="navbar-nav" b-ulbl97hso5><li class="nav-item dropdown" b-ulbl97hso5><a href="javascript:void(0);" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" class="nav-link dropdown-toggle">
+                        Sobre
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown" b-ulbl97hso5><li b-ulbl97hso5><a class="dropdown-item" href="/abrainc" b-ulbl97hso5>Sobre</a></li>
+                        <li b-ulbl97hso5><a class="dropdown-item" href="/politica-privacidade" b-ulbl97hso5>Política de privacidade</a></li>
+                        <li b-ulbl97hso5><a class="dropdown-item" href="/relatorios-anuais" b-ulbl97hso5>Relatórios anuais</a></li></ul></li>
+                <li class="nav-item" b-ulbl97hso5><a href="/associadas" class="nav-link">Associadas</a></li>
+                <li class="nav-item dropdown" b-ulbl97hso5><a href="javascript:void(0);" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" class="nav-link dropdown-toggle">
+                        ABRAINC Lab
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown" b-ulbl97hso5><li b-ulbl97hso5><a class="dropdown-item" href="/lab" b-ulbl97hso5>ABRAINC Lab</a></li>
+                        <li b-ulbl97hso5><a class="dropdown-item" href="/indicadores-publicacoes/indicadores" b-ulbl97hso5>Indicadores</a></li>
+                        <li b-ulbl97hso5><a class="dropdown-item" href="/estudos-pesquisas" b-ulbl97hso5>Estudos e Pesquisas</a></li>
+                        <li b-ulbl97hso5><a class="dropdown-item" href="/dados-academicos" b-ulbl97hso5>Dados Acadêmicos</a></li></ul></li>
+                
+                <li class="nav-item" b-ulbl97hso5><a href="/noticias" class="nav-link active">Notícias</a></li>
+                <li class="nav-item" b-ulbl97hso5><a href="/artigos" class="nav-link">Artigos</a></li>
+                <li class="nav-item dropdown" b-ulbl97hso5><a href="javascript:void(0);" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" class="nav-link dropdown-toggle">
+                        Eventos
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown" b-ulbl97hso5><li b-ulbl97hso5><a target="_blank" class="dropdown-item" href="https://eventos.abrainc.org.br/" b-ulbl97hso5>Eventos</a></li>
+                        <li b-ulbl97hso5><a class="dropdown-item" href="https://patrocinio.abrainc.org.br/" b-ulbl97hso5>Patrocinadores</a></li></ul></li>
+                <li class="nav-item" b-ulbl97hso5><a href="/incorporacast" class="nav-link">Incorporacast</a></li>
+                <li class="nav-item" b-ulbl97hso5><a href="contato" class="nav-link">Contato</a></li></ul></div></div></nav>
+<nav class="nav-mob" b-ulbl97hso5><div class="logo" b-ulbl97hso5><a href="/" b-ulbl97hso5><img src="assets/images/Logo-Abrainc 1.svg" b-ulbl97hso5></a></div>
+    <button class="btn-menu" b-ulbl97hso5><img src="assets/images/menu.svg" b-ulbl97hso5></button>
+    <div class="overlay" id="mob-side-bar" b-ulbl97hso5><div class="top-overlay" b-ulbl97hso5><div class="logo" b-ulbl97hso5><a href="/" b-ulbl97hso5><img src="assets/images/Logo-Abrainc 1.svg" b-ulbl97hso5></a></div>
+            <button class="btn-menu" b-ulbl97hso5><img src="assets/images/menu.svg" b-ulbl97hso5></button></div>
+        <div class="menu" b-ulbl97hso5><p class="title" b-ulbl97hso5>Menu</p>
+            <ul b-ulbl97hso5><li class="item" b-ulbl97hso5><a href="/abrainc" b-ulbl97hso5>ABRAINC</a></li>
+                <li class="item" b-ulbl97hso5><a href="/associadas" b-ulbl97hso5>Associadas</a></li>
+                <li class="item" b-ulbl97hso5><p class="d-flex justify-content-between" b-ulbl97hso5>ABRAINC Lab <img src="assets/images/down.svg" b-ulbl97hso5 /></p>
+                    <div class="sub-menu" style="display: none;" b-ulbl97hso5><ul class="sub-menu-list" aria-labelledby="navbarDropdown" b-ulbl97hso5><li class="item abrainc-lab" b-ulbl97hso5><a href="/lab" b-ulbl97hso5>ABRAINC Lab</a></li>
+                            <li class="item" b-ulbl97hso5><a href="/indicadores-publicacoes/indicadores" b-ulbl97hso5>Indicadores</a></li>
+                            <li class="item" b-ulbl97hso5><a href="/estudos-pesquisas" b-ulbl97hso5>Estudos e Pesquisas</a></li>
+                            <li class="item" b-ulbl97hso5><a href="/dados-academicos" b-ulbl97hso5>Dados Acadêmicos</a></li></ul></div></li>
+                <form class="py-4 py-lg-0" b-ewqs5ptiqr><div class="row col-12 m-0 p-0" b-ewqs5ptiqr><div class="col-12 col-lg-8 m-auto m-0 p-0 me-lg-2" b-ewqs5ptiqr><input type="text" placeholder="Buscar por palavra chave" b-ewqs5ptiqr /></div>
+        <div class="col m-auto m-0 p-0 ms-lg-2 pt-4 pt-lg-0" b-ewqs5ptiqr><button class="btn btn-primary w-100 fw-bold" b-ewqs5ptiqr>Pesquisar</button></div></div></form>
+                <li class="item" b-ulbl97hso5><a href="/noticias" b-ulbl97hso5>Notícias</a></li>
+                <li class="item" b-ulbl97hso5><a href="/artigos" b-ulbl97hso5>Artigos</a></li>
+                <li class="item" b-ulbl97hso5><a href="https://eventos.abrainc.org.br" b-ulbl97hso5>Eventos</a></li>
+                <li class="item" b-ulbl97hso5><a href="/contato" b-ulbl97hso5>Contato</a></li></ul></div>
+        <p class="text" b-ulbl97hso5>ABRAINC nas redes sociais</p>
+        <div class="row justify-content-evenly pe-3" b-ulbl97hso5><a href="javascript:void(0);" class="col-1" b-ulbl97hso5><img src="assets/images/twitter.svg" b-ulbl97hso5></a>
+            <a href="javascript:void(0);" class="col-1" b-ulbl97hso5><img src="assets/images/facebook.svg" b-ulbl97hso5></a>
+            <a href="javascript:void(0);" class="col-1" b-ulbl97hso5><img src="assets/images/instagram.svg" b-ulbl97hso5></a>
+            <a href="javascript:void(0);" class="col-1" b-ulbl97hso5><img src="assets/images/linkedin.svg" b-ulbl97hso5></a>
+            <a href="javascript:void(0);" class="col-1" b-ulbl97hso5><img src="assets/images/youtube.svg" b-ulbl97hso5></a>
+            <a href="javascript:void(0);" class="col-1" b-ulbl97hso5><img src="assets/images/mic.svg" b-ulbl97hso5></a></div></div></nav>
+
+
+
+
+<div class="hero-bg-color"><img src="assets/images/dots.svg" class="polkadots">
+    <div class="container h-100"><div class="row gx-5 align-items-center h-100"><div class="col-lg-6"><h2>Notícias</h2>
+                <p>Fique por dentro de tudo o que rola no setor!</p></div>
+            <div class="col-lg-6"><div class="hero-search"><input type="text" placeholder="Buscar por palavra chave" />
+                    <div class="d-none"><div class="p-1"><div class="spinner-border text-white col-12" role="status"><span class="visually-hidden">Loading...</span></div>
+   <span class="text-secondary col-12 text-center"></span></div></div>
+                    <div class=""><input type="submit" class="custom-btn primary-btn" value="Pesquisar" /></div></div></div></div></div></div>
+<section class><div class="container"><div class="row justify-content-center"><div class="col-lg-4 py-5 ps-4"><div class="notice-boxes"><div class="notice-img"><img src="https:///cdn.abrainc.org.br/files/2025/10/3272a64c-87da-4cd8-9e5c-0d1546cfa1f3.webp" /><span><img src="assets/images/notice.svg"></span></div>
+                                <div class="notice-meta"><div><span class="notice">DISTRATO</span></div>
+                                    <h4 style="min-height: 150px">Com base na Lei do Distrato, STJ confirma reten&#xE7;&#xE3;o de at&#xE9; 50% em contratos com patrim&#xF4;nio de afeta&#xE7;&#xE3;o</h4>
+                                    <span class="notice-date">24 de Outubro de 2025</span>
+                                    <div class="read-news"><a href="distrato/2025/10/24/com-base-na-lei-do-distrato-stj-confirma-retencao-de-ate-50-em-contratos-com-patrimonio-de-afetacao">Ler notícia <i class="fa-solid fa-arrow-right-long"></i></a></div></div></div></div><div class="col-lg-4 py-5 ps-4"><div class="notice-boxes"><div class="notice-img"><img src="https:///cdn.abrainc.org.br/files/2025/10/50c4728a-2a13-4579-8c64-479acb1904ec.webp" /><span><img src="assets/images/notice.svg"></span></div>
+                                <div class="notice-meta"><div><span class="notice">ABRAINC NEWS</span></div>
+                                    <h4 style="min-height: 150px">ABRAINC lan&#xE7;a vers&#xE3;o digital da segunda edi&#xE7;&#xE3;o da Revista Incorpora</h4>
+                                    <span class="notice-date">23 de Outubro de 2025</span>
+                                    <div class="read-news"><a href="abrainc-news/2025/10/23/abrainc-lanca-versao-digital-da-segunda-edicao-da-revista-incorpora">Ler notícia <i class="fa-solid fa-arrow-right-long"></i></a></div></div></div></div><div class="col-lg-4 py-5 ps-4"><div class="notice-boxes"><div class="notice-img"><img src="https:///cdn.abrainc.org.br/files/2025/10/c34a2ac8-fbfb-4a47-bdff-94bfbe3af5a1.webp" /><span><img src="assets/images/notice.svg"></span></div>
+                                <div class="notice-meta"><div><span class="notice">APOIO INSTITUCIONAL</span></div>
+                                    <h4 style="min-height: 150px">Pr&#xEA;mio Seconci-SP vai para 34 obras e profissionais</h4>
+                                    <span class="notice-date">22 de Outubro de 2025</span>
+                                    <div class="read-news"><a href="apoio-institucional/2025/10/22/premio-seconcisp-vai-para-34-obras-e-profissionais">Ler notícia <i class="fa-solid fa-arrow-right-long"></i></a></div></div></div></div><div class="col-lg-4 py-5 ps-4"><div class="notice-boxes"><div class="notice-img"><img src="https:///cdn.abrainc.org.br/files/2025/10/3d126bf5-a1da-4966-9832-a3a10bee6c72.webp" /><span><img src="assets/images/notice.svg"></span></div>
+                                <div class="notice-meta"><div><span class="notice">CR&#xC9;DITO IMOBILI&#xC1;RIO</span></div>
+                                    <h4 style="min-height: 150px">Banco Central prop&#xF5;e modelo de amortiza&#xE7;&#xE3;o adicional para financiamentos imobili&#xE1;rios indexados ao IPCA</h4>
+                                    <span class="notice-date">22 de Outubro de 2025</span>
+                                    <div class="read-news"><a href="credito-imobiliario/2025/10/22/banco-central-propoe-modelo-de-amortizacao-adicional-para-financiamentos-imobiliarios-indexados-ao-ipca">Ler notícia <i class="fa-solid fa-arrow-right-long"></i></a></div></div></div></div><div class="col-lg-4 py-5 ps-4"><div class="notice-boxes"><div class="notice-img"><img src="https:///cdn.abrainc.org.br/files/2025/10/e5a257b0-27f8-432f-ba9c-860659301276.webp" /><span><img src="assets/images/notice.svg"></span></div>
+                                <div class="notice-meta"><div><span class="notice">ABRAINC NEWS</span></div>
+                                    <h4 style="min-height: 150px">ABRAINC participa do Constru&#xE7;&#xE3;o Day 2025 da TOTVS</h4>
+                                    <span class="notice-date">22 de Outubro de 2025</span>
+                                    <div class="read-news"><a href="abrainc-news/2025/10/22/abrainc-participa-do-construcao-day-2025-da-totvs">Ler notícia <i class="fa-solid fa-arrow-right-long"></i></a></div></div></div></div><div class="col-lg-4 py-5 ps-4"><div class="notice-boxes"><div class="notice-img"><img src="https:///cdn.abrainc.org.br/files/2025/10/340e6d9e-1e3a-4636-9a59-b2e1fa745f56.webp" /><span><img src="assets/images/notice.svg"></span></div>
+                                <div class="notice-meta"><div><span class="notice">PRODUTIVIDADE</span></div>
+                                    <h4 style="min-height: 150px">4&#xAA; edi&#xE7;&#xE3;o do Pr&#xEA;mio Produtividade Do Mesmo Lado ser&#xE1; entregue na Construlev Expo</h4>
+                                    <span class="notice-date">21 de Outubro de 2025</span>
+                                    <div class="read-news"><a href="produtividade/2025/10/21/4-edicao-do-premio-produtividade-do-mesmo-lado-sera-entregue-na-construlev-expo">Ler notícia <i class="fa-solid fa-arrow-right-long"></i></a></div></div></div></div><nav aria-label="Page navigation example"><ul class="pagination justify-content-center"><li class="page-item"><button class="page-link" aria-label="Previous"><span aria-hidden="true"><i class="fa-solid fa-angle-left"></i></span></button></li><li class="page-item active"><button class="page-link" disabled>1</button></li><li class="page-item "><button class="page-link">2</button></li><li class="page-item "><button class="page-link">3</button></li><li class="page-item "><button class="page-link">4</button></li><li class="page-item"><button class="page-link" aria-label="Next"><span aria-hidden="true"><i class="fa-solid fa-angle-right"></i></span></button></li></ul></nav></div></div></section>
+<button id="81e5f5c3-c27a-492d-a635-c8e18cd26a98" class="btn btn-primary d-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasBottom" aria-controls="offcanvasBottom" b-6t0p2as11u>Toggle bottom offcanvas</button>
+
+<div class="offcanvas offcanvas-bottom" style="background-color: #0064CD;height:auto;" tabindex="-1" id="offcanvasBottom" aria-labelledby="offcanvasBottomLabel" b-6t0p2as11u><div class="offcanvas-body" b-6t0p2as11u><div class="body-cookie" b-6t0p2as11u><button class="close-cookie" data-bs-dismiss="offcanvas" aria-label="Close" b-6t0p2as11u><i class="fa-solid fa-circle-xmark" b-6t0p2as11u></i></button>
+            <h3 b-6t0p2as11u>Esse site usa cookies</h3>
+            <p b-6t0p2as11u>Utilizamos ferramentas e serviços de terceiros que utilizam cookies. Essas ferramentas ajudam a oferecer uma melhor experiência de navegação no site. Ao clicar no botão “Aceitar” ou continuar a visualizar o nosso site, você concorda com o uso de cookies em nosso site. <a href="/politica-cookies" class='text-white' data-bs-dismiss="offcanvas" aria-label="Close" b-6t0p2as11u>Obtenha mais informações</a>.</p>
+            <div class="d-flex justify-content-lg-end justify-content-center" b-6t0p2as11u><button class="btn-recuso" data-bs-dismiss="offcanvas" aria-label="Close" b-6t0p2as11u>Não aceito</button>
+                <button class="btn-aceito" data-bs-dismiss="offcanvas" aria-label="Close" b-6t0p2as11u>Aceito</button></div></div></div></div>
+<footer id="primaryFooter" b-2x0ggc6rfh><div class="to-top" b-2x0ggc6rfh><a class="desk" style="cursor: pointer" b-2x0ggc6rfh><i class="fa-solid fa-chevron-up" b-2x0ggc6rfh></i></a></div>
+    <div class="top-footer" b-2x0ggc6rfh><div class="container h-100" b-2x0ggc6rfh><div class="row h-100" b-2x0ggc6rfh><div class="col-lg-6" b-2x0ggc6rfh><div class="footer-left" b-2x0ggc6rfh><div class="footer-contact" b-2x0ggc6rfh><h4 b-2x0ggc6rfh>Fale conosco</h4>
+                                <ul class="mb-lg-0 mb-5" b-2x0ggc6rfh><li class="text-white" b-2x0ggc6rfh><a href="tel:&lt;a href=&quot;tel:&#x2B;551127371400&quot; style=&quot;color: rgb(255, 255, 255);&quot;&gt;&#x2B;55 11 2737-1400&lt;/a&gt;&lt;br&gt;" b-2x0ggc6rfh><a href="tel:+551127371400" style="color: rgb(255, 255, 255);">+55 11 2737-1400</a><br></a></li><li class="text-white" b-2x0ggc6rfh><a href="mailto:&lt;a href=&quot;mailto:abrainc@abrainc.org.br&quot; style=&quot;color: rgb(255, 255, 255);&quot;&gt;abrainc@abrainc.org.br&lt;/a&gt;&lt;br&gt;" b-2x0ggc6rfh><a href="mailto:abrainc@abrainc.org.br" style="color: rgb(255, 255, 255);">abrainc@abrainc.org.br</a><br></a></li></ul></div><div class="footer-links" b-2x0ggc6rfh><a href="/politica-privacidade" b-2x0ggc6rfh>Pol&#xED;tica de privacidade</a></div></div></div>
+                <div class="col-lg-6" b-2x0ggc6rfh><div class="footer-right" b-2x0ggc6rfh><div class="text-center" b-2x0ggc6rfh><h3 b-2x0ggc6rfh>ABRAINC nas Redes Sociais</h3></div><ul class="footer-social" b-2x0ggc6rfh><li b-2x0ggc6rfh><a href="https://www.instagram.com/abraincoficial/" b-2x0ggc6rfh><img src="https://cdn.abrainc.org.br/files/2023/8/redeSocialModelUrlIcone-20-26-15.png" b-2x0ggc6rfh /></a></li><li b-2x0ggc6rfh><a href="https://www.linkedin.com/company/abrainc/?originalSubdomain=pt" b-2x0ggc6rfh><img src="https://cdn.abrainc.org.br/files/2023/8/redeSocialModelUrlIcone-20-25-47.png" b-2x0ggc6rfh /></a></li><li b-2x0ggc6rfh><a href="https://open.spotify.com/show/5cd32bLQyl95gdw0ybuUpA" b-2x0ggc6rfh><img src="https://cdn.abrainc.org.br/files/2023/8/redeSocialModelUrlIcone-20-25-39.png" b-2x0ggc6rfh /></a></li><li b-2x0ggc6rfh><a href="https://twitter.com/abraincoficial" b-2x0ggc6rfh><img src="https://cdn.abrainc.org.br/files/2023/8/redeSocialModelUrlIcone-20-25-30.png" b-2x0ggc6rfh /></a></li><li b-2x0ggc6rfh><a href="https://www.youtube.com/channel/UCZkZpkd_yY7WDJKRPLOC9PA" b-2x0ggc6rfh><img src="https://cdn.abrainc.org.br/files/2023/8/redeSocialModelUrlIcone-20-15-28.png" b-2x0ggc6rfh /></a></li><li b-2x0ggc6rfh><a href="https://www.facebook.com/ABRAINC/" b-2x0ggc6rfh><img src="https://cdn.abrainc.org.br/files/2022/11/redeSocialModelUrlIcone-15-4-10.png" b-2x0ggc6rfh /></a></li></ul></div></div></div></div></div></footer><!--Blazor:{"prerenderId":"e49f67c0adb648beb40c012d71eaaec0"}-->
+
+
+    <div id="blazor-error-ui">
+        
+            Ocorreu um erro. Este aplicativo pode não responder mais até ser recarregado.
+        
+        
+        <a href="" class="reload">Recarregar</a>
+        <a class="dismiss">🗙</a>
+    </div>
+ 
+    <script src="_framework/blazor.server.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+    <script src="atlas.js"></script>
+
+    <script src="assets/vendor/jquery.js"></script>
+    <script src="assets/js/jquery.mask.min.js"></script>
+    <script src="assets/vendor/bootstrap/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="assets/vendor/slick/slick/slick.min.js"></script>
+    <script type="text/javascript" src="assets/vendor/aos-master/dist/aos.js"></script>
+    <script type="text/javascript" src="assets/js/owl.carousel.js"></script>
+    <script type="text/javascript" src="assets/js/main.js"></script>
+    <script src="_content/BlazorInputMask/Main.js"></script>
+    <script src="_content/BlazorInputMask/IMask.js"></script>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WMRLJ5H"
+                height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+
+
+</body>
+</html>

@@ -1,0 +1,603 @@
+
+<!doctype html>
+<html lang="pt-br" dir="ltr">
+	<head>
+		
+			<!-- add google analytics -->
+			<!-- Global site tag (gtag.js) - Google Analytics -->
+			<script async src='https://www.googletagmanager.com/gtag/js?id=G-1FFP2J3MS6'></script>
+			<script>
+				window.dataLayer = window.dataLayer || [];
+				function gtag(){dataLayer.push(arguments);}
+				gtag('js', new Date());
+
+				gtag('config', 'G-1FFP2J3MS6');
+			</script>
+			
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<meta charset="utf-8">
+	<meta name="author" content="Rafaella Osler">
+	<meta name="description" content="Fundada no dia 11 de novembro de 1983, a Associação Brasileira das Secretarias de Finanças das Capitais (ABRASF) surgiu com o intuito de aperfeiçoar a gestão fi">
+	<meta name="generator" content="Helix Ultimate - The Most Popular Joomla! Template Framework.">
+	<title>ABRASF - Associação Brasileira das Secretarias de Finanças das Capitais - ABRASF e FNP debatem composição do Comitê Gestor do IBS</title>
+	<link href="/images/tema/logo/logo_abrasf_simbolo.png" rel="icon" type="image/vnd.microsoft.icon">
+	<link href="https://abrasf.org.br/inicio/busca?format=opensearch" rel="search" title="OpenSearch ABRASF - Associação Brasileira das Secretarias de Finanças das Capitais" type="application/opensearchdescription+xml">
+<link href="/media/vendor/awesomplete/css/awesomplete.css?1.1.5" rel="stylesheet" />
+	<link href="/media/vendor/joomla-custom-elements/css/joomla-alert.min.css?0.2.0" rel="stylesheet" />
+	<link href="/media/plg_system_jcepro/site/css/content.min.css?86aa0286b6232c4a5b58f892ce080277" rel="stylesheet" />
+	<link href="//fonts.googleapis.com/css?family=Barlow Condensed:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&amp;subset=latin&amp;display=swap" rel="stylesheet" media="none" onload="media=&quot;all&quot;" />
+	<link href="/templates/abrasf/css/bootstrap.min.css" rel="stylesheet" />
+	<link href="/plugins/system/helixultimate/assets/css/system-j4.min.css" rel="stylesheet" />
+	<link href="/media/system/css/joomla-fontawesome.min.css?fc0b0212b28b8fee72331a4de1bb4e36" rel="stylesheet" />
+	<link href="/templates/abrasf/css/template.css" rel="stylesheet" />
+	<link href="/templates/abrasf/css/presets/default.css" rel="stylesheet" />
+	<link href="/templates/abrasf/css/custom-compiled.css" rel="stylesheet" />
+	<link href="/templates/abrasf/css/custom.css" rel="stylesheet" />
+	<style>.view-eventos .header-events {
+    display: none !important;
+}
+.view-eventos input#filter_search {
+    border: 2px solid;
+}
+.view-eventos .eventos-list .input-group .btn.filter-search-actions__button {
+    border: 2px solid #222529 !important;
+    border-top-right-radius: 0.5rem;
+    border-bottom-right-radius: 0.5rem;
+}
+.sp-page-title {
+	background: #1d775d;
+}
+/* AJUSTES RESPONSIVO */
+@media screen and (max-width: 767px){
+	.logo-image {
+		height: 60px !important; 
+	}
+	#sp-header.header-sticky, #sp-header.header-sticky .logo, #sp-header.header-sticky #offcanvas-toggler {
+		height: 70px;
+	}
+	#sp-header.header-sticky .logo-image {
+		height: 60px;
+	}
+}
+@media screen and (max-width: 575px){
+	#offcanvas-toggler {
+		padding-right: 30px;
+		margin-left: 0 !important;
+	}
+       .sp-page-title, .sp-page-title-bread .breadcrumb {
+		padding-left: 15px;
+		padding-right: 15px;
+	}
+}
+.site.view-userdocuments .calendarfilter,
+.site.view-userdocuments .calendarfilter + div {
+    display: none !important;
+}
+.site.com_edocman #jform_description-lbl,
+.site.com_edocman #editor-xtd-buttons, 
+.site.com_edocman #jform_description_tbl{
+    display: none !important;
+}
+/*CAMPOS EXTRAS EVENTO*/
+div#camposExtrasEventoContainer .control-group:first-child:last-child {
+    width: 50%;
+    text-align: center;
+}
+
+@media screen and (max-width: 575px) {
+    div#camposExtrasEventoContainer .control-group:first-child:last-child {
+        width: 100%;
+    }
+}
+
+#sp-header .sp-menu-item img {
+    margin: auto ;
+}</style>
+	<style>body{font-family: 'Barlow Condensed', sans-serif;font-weight: 300;text-decoration: none;}
+</style>
+	<style>.logo-image {height:85px;}.logo-image-phone {height:85px;}</style>
+	<style>@media(max-width: 992px) {.logo-image {height: 60px;}.logo-image-phone {height: 60px;}}</style>
+	<style>@media(max-width: 576px) {.logo-image {height: 40px;}.logo-image-phone {height: 40px;}}</style>
+	<style>#sp-base{ background-color:#71B03C; }</style>
+	<style>#sp-footer{ background-color:#000000; }</style>
+<script src="/media/vendor/jquery/js/jquery.min.js?3.7.1"></script>
+	<script src="/media/legacy/js/jquery-noconflict.min.js?647005fc12b79b3ca2bb30c059899d5994e3e34d"></script>
+	<script type="application/json" class="joomla-script-options new">{"data":{"breakpoints":{"tablet":991,"mobile":480},"header":{"stickyOffset":"100"}},"joomla.jtext":{"MOD_FINDER_SEARCH_VALUE":"Pesquisar &hellip;","JLIB_JS_AJAX_ERROR_OTHER":"Ocorreu um erro ao buscar os dados JSON: C\u00f3digo do estado do HTTP %s.","JLIB_JS_AJAX_ERROR_PARSE":"Ocorreu um erro relacionado \u00e0 an\u00e1lise ao processar os seguintes dados JSON:<br><code style=\"color:inherit;white-space:pre-wrap;padding:0;margin:0;border:0;background:inherit;\">%s<\/code>","ERROR":"Erro","MESSAGE":"Mensagem","NOTICE":"Notifica\u00e7\u00e3o","WARNING":"Aviso","JCLOSE":"Fechar","JOK":"Ok","JOPEN":"Abrir"},"finder-search":{"url":"\/component\/finder\/?task=suggestions.suggest&format=json&tmpl=component&Itemid=101"},"system.paths":{"root":"","rootFull":"https:\/\/abrasf.org.br\/","base":"","baseFull":"https:\/\/abrasf.org.br\/"},"csrf.token":"e3d2f1df2d9ba400f814faab3cfd3b16"}</script>
+	<script src="/media/system/js/core.min.js?37ffe4186289eba9c5df81bea44080aff77b9684"></script>
+	<script src="/media/vendor/bootstrap/js/bootstrap-es5.min.js?5.3.2" nomodule defer></script>
+	<script src="/media/system/js/showon-es5.min.js?0e293ba9dec283752e25f4e1d5eb0a6f8c07d3be" defer nomodule></script>
+	<script src="/media/com_finder/js/finder-es5.min.js?e6d3d1f535e33b5641e406eb08d15093e7038cc2" nomodule defer></script>
+	<script src="/media/system/js/messages-es5.min.js?c29829fd2432533d05b15b771f86c6637708bd9d" nomodule defer></script>
+	<script src="/media/vendor/bootstrap/js/alert.min.js?5.3.2" type="module"></script>
+	<script src="/media/vendor/bootstrap/js/button.min.js?5.3.2" type="module"></script>
+	<script src="/media/vendor/bootstrap/js/carousel.min.js?5.3.2" type="module"></script>
+	<script src="/media/vendor/bootstrap/js/collapse.min.js?5.3.2" type="module"></script>
+	<script src="/media/vendor/bootstrap/js/dropdown.min.js?5.3.2" type="module"></script>
+	<script src="/media/vendor/bootstrap/js/modal.min.js?5.3.2" type="module"></script>
+	<script src="/media/vendor/bootstrap/js/offcanvas.min.js?5.3.2" type="module"></script>
+	<script src="/media/vendor/bootstrap/js/popover.min.js?5.3.2" type="module"></script>
+	<script src="/media/vendor/bootstrap/js/scrollspy.min.js?5.3.2" type="module"></script>
+	<script src="/media/vendor/bootstrap/js/tab.min.js?5.3.2" type="module"></script>
+	<script src="/media/vendor/bootstrap/js/toast.min.js?5.3.2" type="module"></script>
+	<script src="/media/system/js/showon.min.js?f79c256660e2c0ca2179cf7f3168ea8143e1af82" type="module"></script>
+	<script src="/media/vendor/awesomplete/js/awesomplete.min.js?1.1.5" defer></script>
+	<script src="/media/com_finder/js/finder.min.js?a2c3894d062787a266d59d457ffba5481b639f64" type="module"></script>
+	<script src="/media/mod_menu/js/menu-es5.min.js?fc0b0212b28b8fee72331a4de1bb4e36" nomodule defer></script>
+	<script src="/media/system/js/messages.min.js?7f7aa28ac8e8d42145850e8b45b3bc82ff9a6411" type="module"></script>
+	<script src="https://abrasf.org.br/plugins/system/smartresetpass/assets/script.js"></script>
+	<script src="https://abrasf.org.br/media/thomisticus/js/vendor/sweetalert2/sweetalert2.min.js"></script>
+	<script src="/templates/abrasf/js/main.js"></script>
+	<script src="/templates/abrasf/js/custom.js"></script>
+	<script>template="abrasf";</script>
+	<meta property="og:url" content="https://abrasf.org.br/comunicacao/noticias/abrasf-e-fnp-debatem-composicao-do-comite-gestor-do-ibs" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="ABRASF e FNP debatem composição do Comitê Gestor do IBS" />
+	<meta property="og:description" content="A Associação Brasileira das Secretarias de Finanças das Capitais (Abrasf) realizou, nesta quinta-feira (13), uma reunião on-line para discutir a formação d..." />
+	<meta property="og:image" content="https://abrasf.org.br/images/2025/Notícias/Frase_Motivacional_Instagram_Feed_Twitter.png#joomlaImage://local-images/2025/Notícias/Frase_Motivacional_Instagram_Feed_Twitter.png?width=540&height=540" />
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:domain" content="https://abrasf.org.br/">
+	<meta property="twitter:url" content="https://abrasf.org.br/comunicacao/noticias/abrasf-e-fnp-debatem-composicao-do-comite-gestor-do-ibs" />
+	<meta name="twitter:title" content="ABRASF e FNP debatem composição do Comitê Gestor do IBS" />
+	<meta name="twitter:description" content="A Associação Brasileira das Secretarias de Finanças das Capitais (Abrasf) realizou, nesta quinta-feira (13), uma reunião on-line para discutir a formação d..." />
+	<meta name="twitter:image" content="https://abrasf.org.br/images/2025/Notícias/Frase_Motivacional_Instagram_Feed_Twitter.png#joomlaImage://local-images/2025/Notícias/Frase_Motivacional_Instagram_Feed_Twitter.png?width=540&height=540" />
+	</head>
+	<body class="site helix-ultimate hu com_content com-content view-article layout-blog task-none itemid-182 pt-br ltr sticky-header layout-fluid offcanvas-init offcanvs-position-right lista-noticias">
+
+		
+		
+		<div class="body-wrapper">
+			<div class="body-innerwrapper">
+				
+	<div class="sticky-header-placeholder"></div>
+
+<header id="sp-header-content" >
+	<div id="sp-top-bar" class="d-none d-lg-block">
+		<div class="container">
+			<div class="container-inner">
+				<div class="row">
+					<div id="sp-top1" class="col-xl-4 col-4">
+						<div class="sp-column align-items-center d-flex gap-2 h-100">
+							<div class="sp-module mb-2"><div class="sp-module-content"><div class="mod-banners bannergroup">
+
+    <div class="mod-banners__item banneritem">
+                                        <a href="/component/banners/click/1" class="bannerlink" title="Facebook" target="_blank">
+    <i class="fab fa-facebook-f" aria-hidden="true"></i>
+</a>            </div>
+    <div class="mod-banners__item banneritem">
+                                        <a href="/component/banners/click/2" class="bannerlink" title="Instagram" target="_blank">
+    <i class="fab fa-instagram" aria-hidden="true"></i>
+</a>            </div>
+    <div class="mod-banners__item banneritem">
+                                        <a href="/component/banners/click/5" class="bannerlink" title="Linkedin" target="_blank">
+    <i class="fab fa-linkedin" aria-hidden="true"></i>
+</a>            </div>
+    <div class="mod-banners__item banneritem">
+                                        <a href="/component/banners/click/12" class="bannerlink" title="Whatsapp" target="_blank">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+</a>            </div>
+
+</div>
+</div></div>
+						</div>
+					</div>
+
+					<div id="sp-top2" class="col-xl-8 col-8">
+						<div class="sp-column text-center text-lg-start">
+							<!-- Related Modules -->
+							<div class="d-none d-lg-flex header-modules align-items-center">
+																<div class="sp-module "><div class="sp-module-content">
+<form class="mod-finder js-finder-searchform form-search" action="/inicio/busca" method="get" role="search">
+    <label for="mod-finder-searchword0" class="visually-hidden finder"><span class="sr-only">Ir para o resultado</span></label><div class="mod-finder__search input-group"><input type="text" name="q" id="mod-finder-searchword0" class="js-finder-search-query form-control" value="" placeholder=""><button class="btn btn-primary" type="submit"><span class="icon-search icon-white" aria-hidden="true"></span> <span class="sr-only">Ir para o resultado</span></button></div>
+            </form>
+</div></div>																									<div class="sp-module">
+<a class="associe-se__link d-none" href="/cadastre-se?view=pessoaform" ><span class="far fa-user me-2" aria-hidden="true"></span><span class="signin-text d-none d-sm-inline-block">Associe-se</span></a><span class="separator__icon" aria-hidden="true"></span>
+<a class="sp-sign-in" href="/login" ><span class="far fa-user me-1" aria-hidden="true"></span><span class="signin-text d-none d-lg-inline-block">Área do Associado</span></a>
+</div>																
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div id="sp-header-content-inner">
+		<div id="sp-header">
+			<div class="container">
+				<div class="container-inner">
+					<div class="row">
+						<!-- Logo -->
+						<div id="sp-logo" class="col-auto logo__header">
+							<div class="sp-column">
+								<div class="logo"><a href="/">
+				<img class='logo-image '
+					srcset='https://abrasf.org.br/images/tema/logo/logo_abrasf_oficial.png 1x'
+					src='https://abrasf.org.br/images/tema/logo/logo_abrasf_oficial.png'
+					height='85px'
+					alt='Marca da ABRASF'
+				/>
+				</a></div>								
+							</div>
+						</div>
+						<!-- Menu -->
+						<div id="sp-menu" class="col-auto flex-auto">
+							<div class="sp-column d-flex justify-content-end align-items-center">
+								<nav class="sp-megamenu-wrapper d-flex row" role="navigation"><ul class="sp-megamenu-parent menu-animation-fade-down d-none d-lg-flex navbar justify-content-between"><li class="sp-menu-item"></li><li class="sp-menu-item sp-has-child"><a   href="#"  ><img src="/images/tema/icones/institucional.svg#joomlaImage://local-images/tema/icones/institucional.svg?width=147&amp;height=111" alt="Institucional" class="d-lg-block d-none" /><span class="image-title">Institucional</span> </a><div class="sp-dropdown sp-dropdown-main sp-menu-right" style="width: 300px;"><div class="sp-dropdown-inner"><ul class="sp-dropdown-items"><li class="sp-menu-item"><a   href="/institucional/historico"  >Histórico</a></li><li class="sp-menu-item"><a   href="/institucional/objetivos"  >Objetivos</a></li><li class="sp-menu-item"><a   href="/institucional/diretoria"  >Diretoria</a></li><li class="sp-menu-item"><a   href="/institucional/associados"  >Associados</a></li><li class="sp-menu-item"><a   href="/institucional/assessorias"  >Assessorias</a></li><li class="sp-menu-item"><a   href="/institucional/galeria-de-presidentes"  >Galeria de Presidentes</a></li></ul></div></div></li><li class="sp-menu-item sp-has-child active"><a   href="#"  ><img src="/images/tema/icones/comunicacao.svg#joomlaImage://local-images/tema/icones/comunicacao.svg?width=160&amp;height=107" alt="Comunicação" class="d-lg-block d-none" /><span class="image-title">Comunicação</span> </a><div class="sp-dropdown sp-dropdown-main sp-menu-right" style="width: 300px;"><div class="sp-dropdown-inner"><ul class="sp-dropdown-items"><li class="sp-menu-item current-item active"><a aria-current="page"  href="/comunicacao/noticias"  >Notícias</a></li><li class="sp-menu-item"><a   href="/comunicacao/revista-abrasf"  >Revista ABRASF</a></li><li class="sp-menu-item"><a   href="/comunicacao/videos"  >Vídeos</a></li><li class="sp-menu-item"><a   href="/comunicacao/galerias-de-fotos"  >Galerias de Fotos</a></li></ul></div></div></li><li class="sp-menu-item"><a   href="/agenda"  ><img src="/images/tema/icones/agenda.svg#joomlaImage://local-images/tema/icones/agenda.svg?width=131&amp;height=111" alt="Agenda" class="d-lg-block d-none" /><span class="image-title">Agenda</span> </a></li><li class="sp-menu-item sp-has-child"><a   href="#"  ><img src="/images/tema/icones/biblioteca.svg#joomlaImage://local-images/tema/icones/biblioteca.svg?width=152&amp;height=103" alt="Biblioteca" class="d-lg-block d-none" /><span class="image-title">Biblioteca</span> </a><div class="sp-dropdown sp-dropdown-main sp-menu-right" style="width: 300px;"><div class="sp-dropdown-inner"><ul class="sp-dropdown-items"><li class="sp-menu-item"><a   href="/biblioteca/arquivos-publicos"  >Arquivos Públicos</a></li><li class="sp-menu-item"><a   href="/biblioteca/boletim-parecer"  >Boletim / Parecer</a></li></ul></div></div></li><li class="sp-menu-item"><a   href="/grupos-de-trabalho"  ><img src="/images/tema/icones/grupos.svg#joomlaImage://local-images/tema/icones/grupos.svg?width=161&amp;height=113" alt="Grupos de Trabalho" class="d-lg-block d-none" /><span class="image-title">Grupos de Trabalho</span> </a></li><li class="sp-menu-item"><a   href="/contato"  ><img src="/images/tema/icones/contato.svg#joomlaImage://local-images/tema/icones/contato.svg?width=152&amp;height=111" alt="Contato" class="d-lg-block d-none" /><span class="image-title">Contato</span> </a></li><li class="sp-menu-item"></li></ul><a id="offcanvas-toggler" aria-label="Menu" class="offcanvas-toggler-right" href="#"><div class="burger-icon" aria-hidden="true"><span></span><span></span><span></span></div></a></nav>																									
+								
+								
+																																	
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+</header>				
+<section id="sp-section-1" >
+
+				
+	
+<div class="row">
+	<div id="sp-title" class="col-lg-12 "><div class="sp-column "><div class="sp-page-title"style="background-image: url(/images/tema/bg_padrao.jpg);"><div class="container"><h2 class="sp-page-title-heading">Notícias</h2></div></div><div class="sp-page-title-bread"><div class="container">
+<ol itemscope itemtype="https://schema.org/BreadcrumbList" class="breadcrumb">
+			<li class="float-start">
+			<span class="divider fas fa-map-marker-alt" aria-hidden="true"></span>
+		</li>
+	
+				<li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem" class="breadcrumb-item"><a itemprop="item" href="/" class="pathway"><span itemprop="name">ABRASF</span></a>				<meta itemprop="position" content="1">
+			</li>
+					<li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem" class="breadcrumb-item"><a itemprop="item" href="#" class="pathway"><span itemprop="name">Comunicação</span></a>				<meta itemprop="position" content="2">
+			</li>
+					<li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem" class="breadcrumb-item"><a itemprop="item" href="/comunicacao/noticias" class="pathway"><span itemprop="name">Notícias</span></a>				<meta itemprop="position" content="3">
+			</li>
+					<li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem" class="breadcrumb-item active"><span itemprop="name">ABRASF e FNP debatem composição do Comitê Gestor do IBS</span>				<meta itemprop="position" content="4">
+			</li>
+		</ol>
+</div></div></div></div></div>
+				
+	</section>
+
+<section id="sp-main-body" >
+
+										<div class="container">
+					<div class="container-inner">
+						
+	
+<div class="row">
+	
+<main id="sp-component" class="col-lg-12 ">
+	<div class="sp-column ">
+		<div id="system-message-container" aria-live="polite">
+	</div>
+
+
+		
+		<style>
+	.contentpane .article-ratings-social-share {
+		display: none !important;
+	}
+</style>
+
+
+<div class="article-details lista-noticias" itemscope itemtype="https://schema.org/Article">
+	<meta itemprop="inLanguage" content="pt-BR">
+	
+	            <div class="article-header">
+
+			                            <h1 itemprop="headline">
+                    ABRASF e FNP debatem composição do Comitê Gestor do IBS                </h1>
+                                                        </div>
+	
+    	
+	<div class="article-can-edit d-flex flex-wrap justify-content-between">
+				</div>
+	        				<div class="article-info">
+
+	
+		
+		
+		
+		
+					<span class="published" title="Publicado: 14 Março 2025">
+	<time datetime="2025-03-14T15:01:00-03:00" itemprop="datePublished">
+		14 Março 2025	</time>
+</span>
+				
+		
+	
+			
+		
+			</div>
+                
+        
+        
+
+
+		
+			
+		
+		
+
+			<div class="article-ratings-social-share d-flex justify-content-end border-0">
+			<div class="me-auto align-self-center">
+							</div>
+			<div>
+					<div class="article-social-share">
+		<div class="social-share-icon">
+			<ul>
+															<li>
+							<a class="facebook" onClick="window.open('http://www.facebook.com/sharer.php?u=https://abrasf.org.br/comunicacao/noticias/abrasf-e-fnp-debatem-composicao-do-comite-gestor-do-ibs','Facebook','width=600,height=300,left='+(screen.availWidth/2-300)+',top='+(screen.availHeight/2-150)+''); return false;" href="http://www.facebook.com/sharer.php?u=https://abrasf.org.br/comunicacao/noticias/abrasf-e-fnp-debatem-composicao-do-comite-gestor-do-ibs">
+								<span class="fab fa-facebook-f" aria-hidden="true"></span>
+								<span class="sr-only">Facebook</span>
+							</a>
+						</li>
+																																			<li>
+							<a class="twitter" onClick="window.open('http://twitter.com/share?url=https://abrasf.org.br/comunicacao/noticias/abrasf-e-fnp-debatem-composicao-do-comite-gestor-do-ibs&amp;text=ABRASF%20e%20FNP%20debatem%20composição%20do%20Comitê%20Gestor%20do%20IBS','Twitter share','width=600,height=300,left='+(screen.availWidth/2-300)+',top='+(screen.availHeight/2-150)+''); return false;" href="http://twitter.com/share?url=https://abrasf.org.br/comunicacao/noticias/abrasf-e-fnp-debatem-composicao-do-comite-gestor-do-ibs&amp;text=ABRASF%20e%20FNP%20debatem%20composição%20do%20Comitê%20Gestor%20do%20IBS">
+								<span class="fab fa-twitter" aria-hidden="true"></span>
+								<span class="sr-only">Twitter</span>
+							</a>
+						</li>
+																																			<li>
+							<a class="linkedin" onClick="window.open('http://www.linkedin.com/shareArticle?mini=true&url=https://abrasf.org.br/comunicacao/noticias/abrasf-e-fnp-debatem-composicao-do-comite-gestor-do-ibs','Linkedin','width=585,height=666,left='+(screen.availWidth/2-292)+',top='+(screen.availHeight/2-333)+''); return false;" href="http://www.linkedin.com/shareArticle?mini=true&url=https://abrasf.org.br/comunicacao/noticias/abrasf-e-fnp-debatem-composicao-do-comite-gestor-do-ibs">
+								<span class="fab fa-linkedin-in" aria-hidden="true"></span>
+								<span class="sr-only">LinkedIn</span>
+							</a>
+						</li>
+													<li>
+					<a class="whatsapp" href="/" id="whatsapp-share-btt" rel="nofollow" target="_blank">
+
+						<span class="fab fa-whatsapp" aria-hidden="true"></span>
+						<span class="sr-only">HELIX_ULTIMATE_SHARE_WHATSAPP</span>
+
+					</a>
+				</li>
+				<li>
+					<a class="mail" href="#" data-bs-toggle="modal" data-bs-target="#form_email" id="mail-share-btt" rel="nofollow">
+						<span class="fa fa-envelope" aria-hidden="true"></span>
+						<span class="sr-only">HELIX_ULTIMATE_SHARE_MAIL</span>
+					</a>
+				</li>
+				<div class="modal fade" id="form_email" tabindex="-1" aria-labelledby="form_emaillLabel" aria-hidden="true">
+					<div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+						<div class="modal-content">
+							<form action="" method="POST">
+								<input type="hidden" name="e3d2f1df2d9ba400f814faab3cfd3b16" value="1">								<div class="modal-header">
+									<span class="modal-title h5" id="form_emaillLabel">Enviar e-mail</span>
+									<i class="fas fa-times fa-2x" name="CloseTop" data-bs-dismiss="modal" aria-label="Close"></i>
+								</div>
+								<div class="modal-body">
+									<div class="mb-3">
+										<label for="InputEmailto" class="form-label">Enviar para *</label>
+										<div class="input-group">
+											<span class="input-group-text" id="basic-addon1"><i class="far fa-envelope"></i><span class="sr-only">Email</span></span>
+											<input required="true" type="email" name="To" class="form-control" id="InputEmailto" aria-describedby="emailHelp">
+										</div>
+									</div>
+									<div class="mb-3">
+										<label for="InputEmailfrom" class="form-label">Enviar de *</label>
+										<div class="input-group">
+											<span class="input-group-text" id="basic-addon1"><i class="far fa-envelope"></i><span class="sr-only">Email</span></span>
+											<input required="true" type="email" name="From" class="form-control" id="InputEmailfrom" aria-describedby="emailHelp">
+										</div>
+									</div>
+									<div class="mb-3">
+										<label for="InputName" class="form-label">Seu nome *</label>
+										<input required="true" type="text" name="NickName" class="form-control" id="InputName" aria-describedby="emailHelp">
+									</div>
+									<div class="mb-3">
+										<label for="InputAbout" class="form-label">Assunto</label>
+										<input type="text" name="About" class="form-control" id="InputAbout" aria-describedby="emailHelp">
+									</div>
+									<div class="mb-3 sr-only">
+										<label for="InputMessageAlt" class="form-label">Message Alternative</label>
+										<input type="text" name="MessageAlt" class="form-control" id="InputPrivacy" aria-describedby="emailHelp">
+									</div>
+								</div>
+								<div class="modal-footer">
+									<button type="button" name="ClosBottom" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar envio</button>
+									<input type="submit" name="SendEmail" class="btn btn-primary" id="sendEmail" value="Enviar e-mail">
+								</div>
+							</form>
+						</div>
+					</div>
+				</div>
+				<li>
+					<a class="print" href="https://abrasf.org.br/comunicacao/noticias/abrasf-e-fnp-debatem-composicao-do-comite-gestor-do-ibs?tmpl=component&print=1" id="print-share-btt" rel="nofollow" target="_blank" class="d-print-none">
+
+						<span class="fa fa-print" aria-hidden="true"></span>
+						<span class="sr-only">Imprimir matéria</span>
+					</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+<script>
+	//Constrói a URL depois que o DOM estiver pronto
+	document.addEventListener("DOMContentLoaded", function() {
+		//conteúdo que será compartilhado: Título da página + URL
+		var conteudo = encodeURIComponent(document.title + " " + window.location.href);
+		//altera a URL do botão
+		document.getElementById("whatsapp-share-btt").href = "https://api.whatsapp.com/send?text=" + conteudo;
+	});
+	if (window.history.replaceState) {
+		window.history.replaceState(null, null, window.location.href);
+	}
+</script>			</div>
+		</div>
+	
+    <div class="col-lg-10 mx-auto">
+									<div class="article-full-image float-left">
+			<img src="/images/2025/Notícias/Frase_Motivacional_Instagram_Feed_Twitter.png" itemprop="image" alt="ABRASF e FNP debatem composição do Comitê Gestor do IBS" width="540" height="540" loading="lazy">		</div>
+	
+	    </div>
+
+	
+
+	<div class="content-area col-lg-10 mx-auto" itemprop="articleBody" >
+		<p>A Associação Brasileira das Secretarias de Finanças das Capitais (Abrasf) realizou, nesta quinta-feira (13), uma reunião on-line para discutir a formação do Comitê Gestor do Imposto sobre Bens e Serviços (IBS), um dos pilares da Reforma Tributária aprovada pela Emenda Constitucional 132/2023. O encontro reuniu secretários de Finanças/Fazenda de 16 capitais, além de representantes da Frente Nacional de Prefeitas e Prefeitos (FNP) e gestores de médias e grandes cidades.</p>
+<p>O principal tema do debate foi a composição da chapa que será apresentada para a eleição do Comitê Gestor, com foco na representatividade de médios e grandes municípios. A FNP, entidade legalmente responsável pela indicação da chapa dos municípios, assegurou que a escolha seguirá critérios que garantam um equilíbrio federativo adequado e alinhado às necessidades das cidades brasileiras.</p>
+<p>O Comitê Gestor do IBS contará com um Conselho Superior formado por 54 membros: 27 indicados pelos estados e pelo Distrito Federal e outros 27 representantes dos municípios e do DF, além de suplentes. Entre suas atribuições, estão a coordenação da arrecadação, fiscalização, cobrança e distribuição do tributo.</p>
+<p>A presidente da Abrasf e secretária da Fazenda de Florianópolis (SC), Michele Roncalio, ressaltou a importância da colaboração entre os entes federativos. “A Abrasf, em parceria com a FNP, segue empenhada na busca por alternativas que fortaleçam o sistema tributário brasileiro, garantindo uma gestão equitativa e eficiente”, afirmou.</p>
+<p>O secretário Executivo da FNP, Gilberto Perre, esclareceu que, nos próximos dias, a chapa com a indicação de 39 membros, entre titulares e suplentes, deverá ser divulgada pela FNP. Uma nova reunião está prevista para a próxima semana, com o objetivo de definir os próximos passos do processo eleitoral.</p>
+<p><strong>Processo eleitoral do Comitê Gestor do IBS</strong></p>
+<p>A Lei Complementar 214/2025 estabelece que a eleição dos representantes municipais no Comitê Gestor deve ser conduzida por associações de municípios reconhecidas pela Lei das Associações (Lei 14.341/2022). Tanto a FNP quanto a Confederação Nacional de Municípios (CNM) cumprem os requisitos legais e estão habilitadas para coordenar o processo.</p>
+<p>O sistema eleitoral prevê que 14 dos 27 representantes municipais sejam eleitos por maioria simples, com base nos votos das prefeitas e prefeitos do país. Os demais 13 serão escolhidos por um sistema de votação ponderada, no qual o peso do voto varia de acordo com a população de cada município. Cada região do Brasil deverá contar com pelo menos um representante.</p>
+<p>Para garantir a transparência do pleito, será contratada uma empresa especializada em eleições eletrônicas para conduzir a votação via internet, além de uma auditoria independente para fiscalizar o sistema. Mais informações sobre o processo eleitoral serão divulgadas em breve.</p>					</div>
+
+	
+	
+	
+	
+
+	
+		
+
+	
+		
+	
+
+	
+				</div>
+
+
+
+			</div>
+</main>
+</div>
+											</div>
+				</div>
+						
+	</section>
+
+<section id="sp-base" >
+
+						<div class="container">
+				<div class="container-inner">
+			
+	
+<div class="row">
+	<div id="sp-bottom1" class="col-lg-3 "><div class="sp-column "><div class="sp-module mod_end_contact "><div class="sp-module-content">
+<div id="mod-custom167" class="mod-custom custom">
+    <div class="box-end-contact">
+<div class="row">
+<div class="col-auto"><i class="fas fa-map-marker-alt"></i></div>
+<div class="col">
+<p>SHN Quadra 01 - Bloco F - Edifício Vision - Sala 502 - CEP 70701-060 - Brasília-DF</p>
+</div>
+</div>
+<div class="row fw-bold">
+<div class="col-auto"><i class="fas fa-phone-alt"></i></div>
+<div class="col">
+<p>61.3963.4460 / 61.99184.6318</p>
+</div>
+</div>
+<div class="row">
+<div class="col-auto"><i class="fas fa-envelope"></i></div>
+<div class="col">
+<div class="sp-contact-email"><a href="#" id="contact-email-mailto" data-name="abrasf" data-domain="abrasf.org.br"></a></div>
+</div>
+</div>
+</div></div>
+</div></div></div></div><div id="sp-bottom2" class="col-lg-6 "><div class="sp-column "><div class="sp-module "><div class="sp-module-content">
+<nav class="navbar navbar-expand-md" aria-label="Menu Footer">
+    <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbar172" aria-controls="navbar172" aria-expanded="false" aria-label="Alternar Navegação">
+        <span class="icon-menu" aria-hidden="true"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbar172">
+        <ul class="mod-menu mod-list nav  menu_footer d-lg-flex d-none">
+<li class="nav-item item-102 deeper parent"><a href="#" ><img class="d-lg-block d-none" src="/images/tema/icones/institucional.svg" alt="Institucional" width="147" height="111" loading="lazy"><span class="image-title">Institucional</span><span class="menu-toggler"></span></a><ul class="mod-menu__sub list-unstyled small"><li class="nav-item item-191"><a href="/institucional/historico" >Histórico</a></li><li class="nav-item item-383"><a href="/institucional/objetivos" >Objetivos</a></li><li class="nav-item item-384"><a href="/institucional/diretoria" >Diretoria</a></li><li class="nav-item item-595"><a href="/institucional/associados" >Associados</a></li><li class="nav-item item-601"><a href="/institucional/assessorias" >Assessorias</a></li><li class="nav-item item-602"><a href="/institucional/galeria-de-presidentes" >Galeria de Presidentes</a></li></ul></li><li class="nav-item item-603 active deeper parent"><a href="#" ><img class="d-lg-block d-none" src="/images/tema/icones/comunicacao.svg" alt="Comunicação" width="160" height="107" loading="lazy"><span class="image-title">Comunicação</span><span class="menu-toggler"></span></a><ul class="mod-menu__sub list-unstyled small"><li class="nav-item item-182 current active"><a href="/comunicacao/noticias" >Notícias</a></li><li class="nav-item item-604"><a href="/comunicacao/revista-abrasf" >Revista ABRASF</a></li><li class="nav-item item-605"><a href="/comunicacao/videos" >Vídeos</a></li><li class="nav-item item-562"><a href="/comunicacao/galerias-de-fotos" >Galerias de Fotos</a></li></ul></li><li class="nav-item item-183"><a href="/agenda" ><img class="d-lg-block d-none" src="/images/tema/icones/agenda.svg" alt="Agenda" width="131" height="111" loading="lazy"><span class="image-title">Agenda</span></a></li><li class="nav-item item-600 deeper parent"><a href="#" ><img class="d-lg-block d-none" src="/images/tema/icones/biblioteca.svg" alt="Biblioteca" width="152" height="103" loading="lazy"><span class="image-title">Biblioteca</span><span class="menu-toggler"></span></a><ul class="mod-menu__sub list-unstyled small"><li class="nav-item item-623"><a href="/biblioteca/arquivos-publicos" >Arquivos Públicos</a></li><li class="nav-item item-639"><a href="/biblioteca/boletim-parecer" >Boletim / Parecer</a></li></ul></li><li class="nav-item item-606"><a href="/grupos-de-trabalho" ><img class="d-lg-block d-none" src="/images/tema/icones/grupos.svg" alt="Grupos de Trabalho" width="161" height="113" loading="lazy"><span class="image-title">Grupos de Trabalho</span></a></li><li class="nav-item item-190"><a href="/contato" ><img class="d-lg-block d-none" src="/images/tema/icones/contato.svg" alt="Contato" width="152" height="111" loading="lazy"><span class="image-title">Contato</span></a></li></ul>
+    </div>
+</nav>
+</div></div></div></div><div id="sp-bottom3" class="col-lg-3 "><div class="sp-column  h-100"><div class="sp-module  m-0 h-100 d-flex align-items-center justify-content-center"><div class="sp-module-content">
+<div id="mod-custom142" class="mod-custom custom">
+    <p class="m-0 py-5 d-flex justify-content-center align-items-end"><img src="/images/tema/logo/logo_abrasf_texto_branco.png" alt="logo pequena" width="322" height="88" /></p></div>
+</div></div></div></div></div>
+							</div>
+			</div>
+			
+	</section>
+
+<footer id="sp-footer" class="d-flex align-items-center justify-content-center justify-content-lg-between">
+
+						<div class="container">
+				<div class="container-inner">
+			
+	
+<div class="row">
+	<div id="sp-footer1" class="col-lg-8 "><div class="sp-column  h-100 d-flex align-items-center justify-content-center justify-content-lg-start"><span class="sp-copyright">Copyright ABRASF | 2025 | Todos os direitos reservados.</span></div></div><div id="sp-footer2" class="col-lg-4 "><div class="sp-column  h-100 d-flex align-items-center justify-content-center justify-content-lg-end"><div class="sp-module d-inline-block"><div class="sp-module-content">
+<div id="mod-custom111" class="mod-custom custom">
+    <p class="logo__tridia m-0 pt-1"><a href="https://tridia.com.br/" target="_blank" rel="noopener"> <img src="/images/tema/logo/tridia_branca.svg" alt="tridia 1" width="100" height="28" /></a></p></div>
+</div></div></div></div></div>
+							</div>
+			</div>
+			
+	</footer>
+			</div>
+		</div>
+
+		<!-- Off Canvas Menu -->
+		<div class="offcanvas-overlay"></div>
+		<!-- Rendering the offcanvas style -->
+		<!-- If canvas style selected then render the style -->
+		<!-- otherwise (for old templates) attach the offcanvas module position -->
+					<div class="offcanvas-menu">
+	<div class="d-flex align-items-center p-3 pt-4">
+		<a href="#" class="close-offcanvas" aria-label="Close Off-canvas">
+			<div class="burger-icon">
+				<span></span>
+				<span></span>
+				<span></span>
+			</div>
+		</a>
+	</div>
+	<div class="offcanvas-inner">
+		<div class="d-flex header-modules mb-3">
+							<div class="sp-module "><div class="sp-module-content">
+<form class="mod-finder js-finder-searchform form-search" action="/inicio/busca" method="get" role="search">
+    <label for="mod-finder-searchword0" class="visually-hidden finder"><span class="sr-only">Ir para o resultado</span></label><div class="mod-finder__search input-group"><input type="text" name="q" id="mod-finder-searchword0" class="js-finder-search-query form-control" value="" placeholder=""><button class="btn btn-primary" type="submit"><span class="icon-search icon-white" aria-hidden="true"></span> <span class="sr-only">Ir para o resultado</span></button></div>
+            </form>
+</div></div>			
+							<div class="sp-module">
+<a class="associe-se__link d-none" href="/cadastre-se?view=pessoaform" ><span class="far fa-user me-2" aria-hidden="true"></span><span class="signin-text d-none d-sm-inline-block">Associe-se</span></a><span class="separator__icon" aria-hidden="true"></span>
+<a class="sp-sign-in" href="/login" ><span class="far fa-user me-1" aria-hidden="true"></span><span class="signin-text d-none d-lg-inline-block">Área do Associado</span></a>
+</div>					</div>
+		
+					<div class="sp-module "><div class="sp-module-content">
+<div id="mod-custom159" class="mod-custom custom">
+    <div class="row d-flex align-items-center justify-content-between">
+<div class="col-lg-2 container_logo-modelo justify-content-center align-items-center">
+<div class="d-flex justify-content-center align-items-center"><a>
+<div class="logo-modelo"><img src="/images/tema/logo/logo_abrasf_oficial.png" alt="logo-modelo" width="410" height="150" /></div>
+</a></div>
+</div>
+</div></div>
+</div></div><div class="sp-module busca__offcanvas"><div class="sp-module-content">
+<form class="mod-finder js-finder-searchform form-search" action="/inicio/busca" method="get" role="search">
+    <label for="mod-finder-searchword160" class="finder"><span class="sr-only">Ir para o resultado</span></label><div class="mod-finder__search input-group"><input type="text" name="q" id="mod-finder-searchword160" class="js-finder-search-query form-control" value="" placeholder=""><button class="btn btn-primary" type="submit"><span class="icon-search icon-white" aria-hidden="true"></span> <span class="sr-only">Ir para o resultado</span></button></div>
+            </form>
+</div></div><div class="sp-module menu-principal"><div class="sp-module-content"><ul class="menu">
+<li class="item-102 menu-deeper menu-parent"><a href="#" ><img class="d-lg-block d-none" src="/images/tema/icones/institucional.svg" alt="Institucional" width="147" height="111" loading="lazy"><span class="image-title">Institucional</span><span class="menu-toggler"></span></a><ul class="menu-child"><li class="item-191"><a href="/institucional/historico" >Histórico</a></li><li class="item-383"><a href="/institucional/objetivos" >Objetivos</a></li><li class="item-384"><a href="/institucional/diretoria" >Diretoria</a></li><li class="item-595"><a href="/institucional/associados" >Associados</a></li><li class="item-601"><a href="/institucional/assessorias" >Assessorias</a></li><li class="item-602"><a href="/institucional/galeria-de-presidentes" >Galeria de Presidentes</a></li></ul></li><li class="item-603 active menu-deeper menu-parent"><a href="#" ><img class="d-lg-block d-none" src="/images/tema/icones/comunicacao.svg" alt="Comunicação" width="160" height="107" loading="lazy"><span class="image-title">Comunicação</span><span class="menu-toggler"></span></a><ul class="menu-child"><li class="item-182 current active"><a href="/comunicacao/noticias" >Notícias</a></li><li class="item-604"><a href="/comunicacao/revista-abrasf" >Revista ABRASF</a></li><li class="item-605"><a href="/comunicacao/videos" >Vídeos</a></li><li class="item-562"><a href="/comunicacao/galerias-de-fotos" >Galerias de Fotos</a></li></ul></li><li class="item-183"><a href="/agenda" ><img class="d-lg-block d-none" src="/images/tema/icones/agenda.svg" alt="Agenda" width="131" height="111" loading="lazy"><span class="image-title">Agenda</span></a></li><li class="item-600 menu-deeper menu-parent"><a href="#" ><img class="d-lg-block d-none" src="/images/tema/icones/biblioteca.svg" alt="Biblioteca" width="152" height="103" loading="lazy"><span class="image-title">Biblioteca</span><span class="menu-toggler"></span></a><ul class="menu-child"><li class="item-623"><a href="/biblioteca/arquivos-publicos" >Arquivos Públicos</a></li><li class="item-639"><a href="/biblioteca/boletim-parecer" >Boletim / Parecer</a></li></ul></li><li class="item-606"><a href="/grupos-de-trabalho" ><img class="d-lg-block d-none" src="/images/tema/icones/grupos.svg" alt="Grupos de Trabalho" width="161" height="113" loading="lazy"><span class="image-title">Grupos de Trabalho</span></a></li><li class="item-190"><a href="/contato" ><img class="d-lg-block d-none" src="/images/tema/icones/contato.svg" alt="Contato" width="152" height="111" loading="lazy"><span class="image-title">Contato</span></a></li></ul>
+</div></div><div class="sp-module btn-associado-offcanvas"><div class="sp-module-content">
+<div id="mod-custom156" class="mod-custom custom">
+    <p class="m-0"><a href="/login">Área do Associado</a></p></div>
+</div></div>
+		
+		
+					<div class="mb-4">
+							</div>
+		
+							
+				
+		<!-- custom module position -->
+		
+	</div>
+</div>				
+
+		
+		
+
+		<!-- Go to top -->
+					<a href="#" class="sp-scroll-up" aria-label="Scroll Up"><span class="fas fa-angle-up" aria-hidden="true"></span></a>
+					</body>
+</html>

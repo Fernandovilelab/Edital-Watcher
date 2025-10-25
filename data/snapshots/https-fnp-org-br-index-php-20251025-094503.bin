@@ -1,0 +1,1381 @@
+
+<!DOCTYPE html>
+<html prefix="og: http://ogp.me/ns#" lang="pt-br" dir="ltr"
+	  class='com_content view-featured itemid-101 home j31'>
+<head>
+<meta name="google-site-verification" content="REixLghs-eLhmKjhn42jyv9Aj7VghSVid5lKMIwV24g" />
+	<base href="https://fnp.org.br/index.php" />
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	<meta name="generator" content="Joomla! - Open Source Content Management" />
+	<title>Portal FNP - Frente Nacional de Prefeitas e Prefeitos</title>
+	<link href="/?format=feed&amp;type=rss" rel="alternate" type="application/rss+xml" title="RSS 2.0" />
+	<link href="/?format=feed&amp;type=atom" rel="alternate" type="application/atom+xml" title="Atom 1.0" />
+	<link href="/templates/fnp/favicon.ico" rel="shortcut icon" type="image/vnd.microsoft.icon" />
+	<link href="/templates/fnp/local/css/themes/fnp/bootstrap.css" rel="stylesheet" type="text/css" />
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/simple-line-icons/2.4.1/css/simple-line-icons.min.css" rel="stylesheet" type="text/css" />
+	<link href="/components/com_k2/css/k2.css?v=2.11&b=20230112" rel="stylesheet" type="text/css" />
+	<link href="/templates/system/css/system.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/fnp/local/css/themes/fnp/template.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/fnp/local/css/themes/fnp/megamenu.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/fnp/local/css/themes/fnp/off-canvas.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/fnp/fonts/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/fnp/css/custom.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/fnp/css/custom-responsive.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/fnp/local/css/themes/fnp/layouts/corporate.css" rel="stylesheet" type="text/css" />
+	<link href="/modules/mod_calendario/assets/bic_calendar.css" rel="stylesheet" type="text/css" />
+	<link href="/media/com_finder/css/finder.css" rel="stylesheet" type="text/css" />
+	<link href="https://fnp.org.br/modules/mod_adblockdetector/js/sweetalert/sweetalert2.css" rel="stylesheet" type="text/css" />
+	<script type="application/json" class="joomla-script-options new">{"csrf.token":"ae21fb015a8337ea88418c0afe116dfd","system.paths":{"root":"","base":""}}</script>
+	<script src="/media/jui/js/jquery.min.js?aeb43bc44925f297d4b41b6905b2a17e" type="text/javascript"></script>
+	<script src="/media/jui/js/jquery-noconflict.js?aeb43bc44925f297d4b41b6905b2a17e" type="text/javascript"></script>
+	<script src="/media/jui/js/jquery-migrate.min.js?aeb43bc44925f297d4b41b6905b2a17e" type="text/javascript"></script>
+	<script src="/media/k2/assets/js/k2.frontend.js?v=2.11&b=20230112&sitepath=/" type="text/javascript"></script>
+	<script src="/media/system/js/caption.js?aeb43bc44925f297d4b41b6905b2a17e" type="text/javascript"></script>
+	<script src="/plugins/system/t3/base-bs3/bootstrap/js/bootstrap.js" type="text/javascript"></script>
+	<script src="/plugins/system/t3/base-bs3/js/jquery.tap.min.js" type="text/javascript"></script>
+	<script src="/plugins/system/t3/base-bs3/js/off-canvas.js" type="text/javascript"></script>
+	<script src="/plugins/system/t3/base-bs3/js/script.js" type="text/javascript"></script>
+	<script src="/plugins/system/t3/base-bs3/js/menu.js" type="text/javascript"></script>
+	<script src="/plugins/system/t3/base-bs3/js/nav-collapse.js" type="text/javascript"></script>
+	<script src="/modules/mod_calendario/assets/bic_calendar.js" type="text/javascript"></script>
+	<script src="/media/system/js/mootools-core.js?aeb43bc44925f297d4b41b6905b2a17e" type="text/javascript"></script>
+	<script src="/media/system/js/core.js?aeb43bc44925f297d4b41b6905b2a17e" type="text/javascript"></script>
+	<script src="/media/com_finder/js/autocompleter.js" type="text/javascript"></script>
+	<script src="https://fnp.org.br/modules/mod_adblockdetector/js/badblock.js" type="text/javascript"></script>
+	<script src="https://fnp.org.br/modules/mod_adblockdetector/js/sweetalert/sweetalert2.min.js" type="text/javascript"></script>
+	<script type="text/javascript">
+jQuery(window).on('load',  function() {
+				new JCaption('img.caption');
+			});jQuery(function($){ initTooltips(); $("body").on("subform-row-add", initTooltips); function initTooltips (event, container) { container = container || document;$(container).find(".hasTooltip").tooltip({"html": true,"container": "body"});} });function adBlockDetected() {
+		swal({  
+			title: 'AdBlock detectado!',   
+			html:  '<div>Notamos que seu browser provavelmente tem um Ad Blocker ativado. Por favor, esteja ciente de que o nosso site funciona melhor com bloqueadores de conteúdo desligados. Sugerimos que desative o AdBlock e atualize a página.</div><br /><div><a class=\'btn btn-large btn-block btn-success\'  onclick=\'location.reload();\' >Estou ciente. Desejo continuar com ele ativado.</a></div><br /><div style=\'color:#656565;font-size:12px\'>Sua opção será salva por 24h. Após este período, o alerta reaparecerá.</div>'    , 
+			type: 'error',
+			confirmButtonText: 'Yes, delete it!',
+			allowOutsideClick: false,
+			allowEscapeKey: false,
+			showConfirmButton: false
+		});
+	}
+	if(typeof blockAdBlock === 'undefined') {
+	} else {
+		blockAdBlock.onDetected(adBlockDetected);
+		blockAdBlock.on(true, adBlockDetected);
+	}
+	</script>
+
+	
+<!-- META FOR IOS & HANDHELD -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+	<style type="text/stylesheet">
+		@-webkit-viewport   { width: device-width; }
+		@-moz-viewport      { width: device-width; }
+		@-ms-viewport       { width: device-width; }
+		@-o-viewport        { width: device-width; }
+		@viewport           { width: device-width; }
+	</style>
+	<script type="text/javascript">
+		//<![CDATA[
+		if (navigator.userAgent.match(/IEMobile\/10\.0/)) {
+			var msViewportStyle = document.createElement("style");
+			msViewportStyle.appendChild(
+				document.createTextNode("@-ms-viewport{width:auto!important}")
+			);
+			document.getElementsByTagName("head")[0].appendChild(msViewportStyle);
+		}
+		//]]>
+	</script>
+
+
+<meta name="HandheldFriendly" content="true"/>
+<meta name="apple-mobile-web-app-capable" content="YES"/>
+<!-- //META FOR IOS & HANDHELD -->
+
+
+
+<link href='https://fonts.googleapis.com/css?family=Open+Sans:400italic,400' rel='stylesheet' type='text/css'>
+<link href='https://fonts.googleapis.com/css?family=Roboto+Slab:400,700' rel='stylesheet' type='text/css'>
+
+<!-- Le HTML5 shim and media query for IE8 support -->
+<!--[if lt IE 9]>
+<script src="//html5shim.googlecode.com/svn/trunk/html5.js"></script>
+<script type="text/javascript" src="/plugins/system/t3/base-bs3/js/respond.min.js"></script>
+<![endif]-->
+
+<!-- You can add Google Analytics here or use T3 Injection feature -->
+
+<!--[if lt IE 9]>
+<link rel="stylesheet" href="/templates/fnp/css/ie8.css" type="text/css" />
+<![endif]-->
+			<style type="text/css">
+    	.t3-mainnav.navbar-default .navbar-nav > li > a, .t3-mainnav.navbar-default .navbar-nav > li.active > a {
+        	padding: 1px 11px;
+    
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="t3-wrapper corporate"> <!-- Need this wrapper for off-canvas menu. Remove if you don't use of-canvas -->
+
+	
+<!-- MAIN NAVIGATION -->
+<aside	class="t3-top container hidden-xs">
+	<div class="logo-fnp col-xs-3">
+		<h1>
+			<a href="/" title="Frente Nacional de Prefeitas e Prefeitos"> 
+				<img src="/images/logo.png" alt="Frente Nacional de Prefeitas e Prefeitos" />
+			</a>
+		</h1>
+	</div>
+			<div class="social-busca col-xs-9 text-right">
+			<div class="row-fluid">
+							<div class="col-xs-6">
+					<div class="row-fluid">
+						
+
+<div class="custom frase"  >
+	<p style="margin-top: 5px !important;"><span style="font-size: 16pt;">Conectando Cidades</span></p></div>
+
+					</div>
+				</div>
+						
+							<div class="col-xs-6">
+					
+<script type="text/javascript">
+//<![CDATA[
+	jQuery(function($)
+	{
+		var value, $searchword = $('#mod-finder-searchword');
+
+		// Set the input value if not already set.
+		if (!$searchword.val())
+		{
+			$searchword.val('Pesquise no Portal FNP');
+		}
+
+		// Get the current value.
+		value = $searchword.val();
+
+		// If the current value equals the default value, clear it.
+		$searchword.on('focus', function()
+		{	var $el = $(this);
+			if ($el.val() === 'Pesquise no Portal FNP')
+			{
+				$el.val('');
+			}
+		});
+
+		// If the current value is empty, set the previous value.
+		$searchword.on('blur', function()
+		{	var $el = $(this);
+			if (!$el.val())
+			{
+				$el.val(value);
+			}
+		});
+
+		$('#mod-finder-searchform').on('submit', function(e){
+			e.stopPropagation();
+			var $advanced = $('#mod-finder-advanced');
+			// Disable select boxes with no value selected.
+			if ( $advanced.length)
+			{
+				 $advanced.find('select').each(function(index, el) {
+					var $el = $(el);
+					if(!$el.val()){
+						$el.attr('disabled', 'disabled');
+					}
+				});
+			}
+		});
+
+		/*
+		 * This segment of code sets up the autocompleter.
+		 */
+											var url = '/component/finder/?task=suggestions.display&format=json&tmpl=component';
+			var ModCompleter = new Autocompleter.Request.JSON(document.getElementById('mod-finder-searchword'), url, {'postVar': 'q'});
+			});
+//]]>
+</script>
+
+<form id="mod-finder-searchform" action="/resultado-da-busca" method="get" class="form-search">
+	<div class="finder">
+		<input type="text" name="q" id="mod-finder-searchword" class="search-query input-medium" size="25" value="" /><button class="btn btn-primary  finder" type="submit" title="OK"><i class="fa fa-search"></i></button>
+							</div>
+</form>
+
+
+<div class="custom filiese"  >
+	<p><a class="btn btn-default" href="/filie-se" target="_blank">Filie-se</a></p></div>
+
+				</div>
+						</div>
+		</div>
+		
+</aside>
+<header id="t3-mainnav" data-spy="affix" data-offset-top="140" class="wrap navbar navbar-default t3-mainnav">
+
+	<!-- OFF-CANVAS -->
+			
+<button class="btn btn-default off-canvas-toggle hidden-md" type="button" data-pos="left" data-nav="#t3-off-canvas" data-effect="off-canvas-effect-3">
+  <i class="fa fa-bars"></i>
+</button>
+
+<!-- OFF-CANVAS SIDEBAR -->
+<div id="t3-off-canvas" class="t3-off-canvas ">
+
+  <div class="t3-off-canvas-header">
+    <h2 class="t3-off-canvas-header-title">Menu</h2>
+    <!--<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button> -->
+  </div>
+  <!-- NAVBAR MAIN -->
+				<nav class="t3-navbar-collapse navbar-collapse"></nav>
+		
+		<nav class="t3-navbar navbar-collapse collapse hidden">
+			<div  class="t3-megamenu"  data-responsive="true">
+<ul itemscope itemtype="http://www.schema.org/SiteNavigationElement" class="nav navbar-nav level0">
+<li itemprop='name' class="current active dropdown mega" data-id="101" data-level="1">
+<a itemprop='url' class=" dropdown-toggle"  href="/"   data-target="#" data-toggle="dropdown">FNP <em class="caret"></em></a>
+
+<div class="nav-child dropdown-menu mega-dropdown-menu"  ><div class="mega-dropdown-inner">
+<div class="row">
+<div class="col-xs-12 mega-col-nav" data-width="12"><div class="mega-inner">
+<ul itemscope itemtype="http://www.schema.org/SiteNavigationElement" class="mega-nav level1">
+<li itemprop='name'  data-id="160" data-level="2">
+<a itemprop='url' class=""  href="/fnp/historico"   data-target="#">Histórico e Visão </a>
+
+</li>
+<li itemprop='name'  data-id="245" data-level="2">
+<a itemprop='url' class=""  href="https://multimidia.fnp.org.br/biblioteca/documentos/item/1259-diretoria-fnp-bienio-abril-2025-a-abril-2027" target="_blank"   data-target="#">Diretoria</a>
+
+</li>
+<li itemprop='name'  data-id="249" data-level="2">
+<a itemprop='url' class=""  href="https://multimidia.fnp.org.br/biblioteca/documentos/item/1262-estatuto-da-fnp-aprovado-em-07-04-2025"   data-target="#">Estatuto</a>
+
+</li>
+<li itemprop='name'  data-id="356" data-level="2">
+<a itemprop='url' class=""  href="/fnp/a-sede"   data-target="#">A Sede </a>
+
+</li>
+<li itemprop='name'  data-id="531" data-level="2">
+<a itemprop='url' class=""  href="/fnp/municipios-filiados"   data-target="#">Municípios Filiados </a>
+
+</li>
+<li itemprop='name'  data-id="454" data-level="2">
+<a itemprop='url' class=""  href="/stories"   data-target="#">Stories</a>
+
+</li>
+</ul>
+</div></div>
+</div>
+</div></div>
+</li>
+<li itemprop='name'  data-id="246" data-level="1">
+<a itemprop='url' class=""  href="/filie-se"   data-target="#">Filie-se </a>
+
+</li>
+<li itemprop='name' class="dropdown mega" data-id="107" data-level="1">
+<a itemprop='url' class=" dropdown-toggle"  href="#"   data-target="#" data-toggle="dropdown">Internacional<em class="caret"></em></a>
+
+<div class="nav-child dropdown-menu mega-dropdown-menu"  ><div class="mega-dropdown-inner">
+<div class="row">
+<div class="col-xs-12 mega-col-nav" data-width="12"><div class="mega-inner">
+<ul itemscope itemtype="http://www.schema.org/SiteNavigationElement" class="mega-nav level1">
+<li itemprop='name'  data-id="169" data-level="2">
+<a itemprop='url' class=""  href="/internacional/coordenacao-internacional-do-fnp"   data-target="#">Coordenação Internacional da FNP </a>
+
+</li>
+<li itemprop='name'  data-id="170" data-level="2">
+<a itemprop='url' class=""  href="/internacional/cooperacao-internacional-descentralizada"   data-target="#">Cooperação Internacional Descentralizada </a>
+
+</li>
+<li itemprop='name'  data-id="172" data-level="2">
+<a itemprop='url' class=""  href="/internacional/instituicoes-e-redes-internacionais"   data-target="#">Instituições e Redes Internacionais </a>
+
+</li>
+</ul>
+</div></div>
+</div>
+</div></div>
+</li>
+<li itemprop='name'  data-id="161" data-level="1">
+<a itemprop='url' class=""  href="http://multimidia.fnp.org.br/" target="_blank"   data-target="#">Multimídia</a>
+
+</li>
+<li itemprop='name'  data-id="108" data-level="1">
+<a itemprop='url' class=""  href="/publicacoes"   data-target="#">Publicações </a>
+
+</li>
+<li itemprop='name' class="dropdown mega" data-id="109" data-level="1">
+<a itemprop='url' class=" dropdown-toggle"  href="/projetos"   data-target="#" data-toggle="dropdown">Projetos <em class="caret"></em></a>
+
+<div class="nav-child dropdown-menu mega-dropdown-menu"  ><div class="mega-dropdown-inner">
+<div class="row">
+<div class="col-xs-12 mega-col-nav" data-width="12"><div class="mega-inner">
+<ul itemscope itemtype="http://www.schema.org/SiteNavigationElement" class="mega-nav level1">
+<li itemprop='name'  data-id="529" data-level="2">
+<a itemprop='url' class=""  href="/projetos"   data-target="#">Apresentação</a>
+
+</li>
+<li itemprop='name'  data-id="526" data-level="2">
+<a itemprop='url' class=""  href="/projetos/projetos-em-andamento"   data-target="#">Projetos em andamento </a>
+
+</li>
+<li itemprop='name'  data-id="527" data-level="2">
+<a itemprop='url' class=""  href="/projetos/projetos-finalizados"   data-target="#">Projetos finalizados </a>
+
+</li>
+<li itemprop='name'  data-id="528" data-level="2">
+<a itemprop='url' class=""  href="/projetos/iniciativas-parceiras"   data-target="#">Iniciativas parceiras </a>
+
+</li>
+</ul>
+</div></div>
+</div>
+</div></div>
+</li>
+<li itemprop='name'  data-id="250" data-level="1">
+<a itemprop='url' class=""  href="https://eventos2.fnp.org.br"   data-target="#">Eventos</a>
+
+</li>
+<li itemprop='name'  data-id="476" data-level="1">
+<a itemprop='url' class=""  href="/transparencia"   data-target="#">Transparência </a>
+
+</li>
+<li itemprop='name'  data-id="522" data-level="1">
+<a itemprop='url' class=""  href="https://www.tendencias.fnp.org.br/" target="_blank"   data-target="#">Planos de governo</a>
+
+</li>
+</ul>
+</div>
+
+		</nav>
+    <!-- //NAVBAR MAIN -->
+
+  <div class="t3-off-canvas-body">
+    <div class="t3-module module atalhos " id="Mod95"><div class="module-inner"><div class="module-ct"><ul class="nav nav-pills">
+<li class="item-115"><a href="http://multimidia.fnp.org.br/" class="btn btn-default" target="_blank" rel="noopener noreferrer"><img src="/images/nav_imagens.png" alt="Imagens" /><span class="image-title">Imagens</span> </a></li><li class="item-116"><a href="http://multimidia.fnp.org.br/videos" class=" btn btn-default" target="_blank" rel="noopener noreferrer"><img src="/images/nav_videos.png" alt="Vídeos" /><span class="image-title">Vídeos</span> </a></li><li class="item-117"><a href="http://multimidia.fnp.org.br/audios" class="btn btn-default" target="_blank" rel="noopener noreferrer"><img src="/images/nav_audios.png" alt="Áudios" /><span class="image-title">Áudios</span> </a></li><li class="item-118"><a href="http://multimidia.fnp.org.br/biblioteca/publicacoes" class="btn btn-default"><img src="/images/nav_publicacoes.png" alt="Publicações" /><span class="image-title">Publicações</span> </a></li><li class="item-119"><a href="https://www.facebook.com/FrenteNacionaldePrefeitos" class="btn btn-default oculto" target="_blank" rel="noopener noreferrer"><img src="/images/nav_facebook.png" alt="Facebook" /><span class="image-title">Facebook</span> </a></li><li class="item-120"><a href="https://twitter.com/FNPrefeitos" class="btn btn-default oculto" target="_blank" rel="noopener noreferrer"><img src="/images/logos/x-twitter.png" alt="X-Twitter" /><span class="image-title">X-Twitter</span> </a></li><li class="item-121"><a href="https://www.instagram.com/fnprefeitos" class="btn btn-default oculto" target="_blank" rel="noopener noreferrer"><img src="/images/logos/instagram.png" alt="Instagram" /><span class="image-title">Instagram</span> </a></li><li class="item-122"><a href="https://www.youtube.com/tvfnp" class="btn btn-default oculto" target="_blank" rel="noopener noreferrer"><img src="/images/logos/youtube-play.png" alt="Youtube" /><span class="image-title">Youtube</span> </a></li><li class="item-520"><a href="https://www.flickr.com/photos/fnprefeitos/albums" class="btn btn-default oculto"><img src="/images/logos/flickr.png" alt="Flickr" /><span class="image-title">Flickr</span> </a></li><li class="item-521"><a href="https://www.linkedin.com/company/70076974/admin/feed/posts/" class="btn btn-default oculto"><img src="/images/logos/linkedin.png" alt="LinkedIn" /><span class="image-title">LinkedIn</span> </a></li></ul>
+</div></div></div>
+    
+  </div>
+
+</div>
+<!-- //OFF-CANVAS SIDEBAR -->
+		<!-- //OFF-CANVAS -->
+
+	<div class="container">
+
+		<!-- NAVBAR HEADER -->
+		<div class="navbar-header">
+
+			<!-- LOGO -->
+			<div class=" hidden-md hidden-sm hidden-lg logo logo-image">
+				<div class="logo-image">
+					<a href="/" title="Frente Nacional de Prefeitas e Prefeitos">
+													<img class="logo-img" src="/templates/fnp/images/logofnpPB.png" alt="Frente Nacional de Prefeitas e Prefeitos" />
+						
+												
+						<span>Frente Nacional de Prefeitas e Prefeitos</span>
+					</a>
+				</div>
+			</div>
+			<!-- //LOGO -->
+
+											<button type="button" class="navbar-toggle hidden-md hidden-sm hidden-lg" data-toggle="collapse" data-target=".t3-navbar-collapse">
+					<i class="fa fa-bars"></i>
+				</button>
+			
+	    	    <!-- HEAD SEARCH -->
+	    <div class="hidden-md hidden-sm hidden-lg head-search">     
+	      
+<script type="text/javascript">
+//<![CDATA[
+	jQuery(function($)
+	{
+		var value, $searchword = $('#mod-finder-searchword');
+
+		// Set the input value if not already set.
+		if (!$searchword.val())
+		{
+			$searchword.val('Pesquise no Portal FNP');
+		}
+
+		// Get the current value.
+		value = $searchword.val();
+
+		// If the current value equals the default value, clear it.
+		$searchword.on('focus', function()
+		{	var $el = $(this);
+			if ($el.val() === 'Pesquise no Portal FNP')
+			{
+				$el.val('');
+			}
+		});
+
+		// If the current value is empty, set the previous value.
+		$searchword.on('blur', function()
+		{	var $el = $(this);
+			if (!$el.val())
+			{
+				$el.val(value);
+			}
+		});
+
+		$('#mod-finder-searchform').on('submit', function(e){
+			e.stopPropagation();
+			var $advanced = $('#mod-finder-advanced');
+			// Disable select boxes with no value selected.
+			if ( $advanced.length)
+			{
+				 $advanced.find('select').each(function(index, el) {
+					var $el = $(el);
+					if(!$el.val()){
+						$el.attr('disabled', 'disabled');
+					}
+				});
+			}
+		});
+
+		/*
+		 * This segment of code sets up the autocompleter.
+		 */
+											var url = '/component/finder/?task=suggestions.display&format=json&tmpl=component';
+			var ModCompleter = new Autocompleter.Request.JSON(document.getElementById('mod-finder-searchword'), url, {'postVar': 'q'});
+			});
+//]]>
+</script>
+
+<form id="mod-finder-searchform" action="/resultado-da-busca" method="get" class="form-search">
+	<div class="finder">
+		<input type="text" name="q" id="mod-finder-searchword" class="search-query input-medium" size="25" value="" /><button class="btn btn-primary  finder" type="submit" title="OK"><i class="fa fa-search"></i></button>
+							</div>
+</form>
+
+
+<div class="custom filiese"  >
+	<p><a class="btn btn-default" href="/filie-se" target="_blank">Filie-se</a></p></div>
+
+	    </div>
+	    <!-- //HEAD SEARCH -->
+	    
+		</div>
+		<!-- //NAVBAR HEADER -->
+
+		<!-- NAVBAR MAIN -->
+				<nav class="t3-navbar-collapse navbar-collapse collapse"></nav>
+		
+		<nav class="t3-navbar navbar-collapse collapse">
+			<div  class="t3-megamenu"  data-responsive="true">
+<ul itemscope itemtype="http://www.schema.org/SiteNavigationElement" class="nav navbar-nav level0">
+<li itemprop='name' class="current active dropdown mega" data-id="101" data-level="1">
+<a itemprop='url' class=" dropdown-toggle"  href="/"   data-target="#" data-toggle="dropdown">FNP <em class="caret"></em></a>
+
+<div class="nav-child dropdown-menu mega-dropdown-menu"  ><div class="mega-dropdown-inner">
+<div class="row">
+<div class="col-xs-12 mega-col-nav" data-width="12"><div class="mega-inner">
+<ul itemscope itemtype="http://www.schema.org/SiteNavigationElement" class="mega-nav level1">
+<li itemprop='name'  data-id="160" data-level="2">
+<a itemprop='url' class=""  href="/fnp/historico"   data-target="#">Histórico e Visão </a>
+
+</li>
+<li itemprop='name'  data-id="245" data-level="2">
+<a itemprop='url' class=""  href="https://multimidia.fnp.org.br/biblioteca/documentos/item/1259-diretoria-fnp-bienio-abril-2025-a-abril-2027" target="_blank"   data-target="#">Diretoria</a>
+
+</li>
+<li itemprop='name'  data-id="249" data-level="2">
+<a itemprop='url' class=""  href="https://multimidia.fnp.org.br/biblioteca/documentos/item/1262-estatuto-da-fnp-aprovado-em-07-04-2025"   data-target="#">Estatuto</a>
+
+</li>
+<li itemprop='name'  data-id="356" data-level="2">
+<a itemprop='url' class=""  href="/fnp/a-sede"   data-target="#">A Sede </a>
+
+</li>
+<li itemprop='name'  data-id="531" data-level="2">
+<a itemprop='url' class=""  href="/fnp/municipios-filiados"   data-target="#">Municípios Filiados </a>
+
+</li>
+<li itemprop='name'  data-id="454" data-level="2">
+<a itemprop='url' class=""  href="/stories"   data-target="#">Stories</a>
+
+</li>
+</ul>
+</div></div>
+</div>
+</div></div>
+</li>
+<li itemprop='name'  data-id="246" data-level="1">
+<a itemprop='url' class=""  href="/filie-se"   data-target="#">Filie-se </a>
+
+</li>
+<li itemprop='name' class="dropdown mega" data-id="107" data-level="1">
+<a itemprop='url' class=" dropdown-toggle"  href="#"   data-target="#" data-toggle="dropdown">Internacional<em class="caret"></em></a>
+
+<div class="nav-child dropdown-menu mega-dropdown-menu"  ><div class="mega-dropdown-inner">
+<div class="row">
+<div class="col-xs-12 mega-col-nav" data-width="12"><div class="mega-inner">
+<ul itemscope itemtype="http://www.schema.org/SiteNavigationElement" class="mega-nav level1">
+<li itemprop='name'  data-id="169" data-level="2">
+<a itemprop='url' class=""  href="/internacional/coordenacao-internacional-do-fnp"   data-target="#">Coordenação Internacional da FNP </a>
+
+</li>
+<li itemprop='name'  data-id="170" data-level="2">
+<a itemprop='url' class=""  href="/internacional/cooperacao-internacional-descentralizada"   data-target="#">Cooperação Internacional Descentralizada </a>
+
+</li>
+<li itemprop='name'  data-id="172" data-level="2">
+<a itemprop='url' class=""  href="/internacional/instituicoes-e-redes-internacionais"   data-target="#">Instituições e Redes Internacionais </a>
+
+</li>
+</ul>
+</div></div>
+</div>
+</div></div>
+</li>
+<li itemprop='name'  data-id="161" data-level="1">
+<a itemprop='url' class=""  href="http://multimidia.fnp.org.br/" target="_blank"   data-target="#">Multimídia</a>
+
+</li>
+<li itemprop='name'  data-id="108" data-level="1">
+<a itemprop='url' class=""  href="/publicacoes"   data-target="#">Publicações </a>
+
+</li>
+<li itemprop='name' class="dropdown mega" data-id="109" data-level="1">
+<a itemprop='url' class=" dropdown-toggle"  href="/projetos"   data-target="#" data-toggle="dropdown">Projetos <em class="caret"></em></a>
+
+<div class="nav-child dropdown-menu mega-dropdown-menu"  ><div class="mega-dropdown-inner">
+<div class="row">
+<div class="col-xs-12 mega-col-nav" data-width="12"><div class="mega-inner">
+<ul itemscope itemtype="http://www.schema.org/SiteNavigationElement" class="mega-nav level1">
+<li itemprop='name'  data-id="529" data-level="2">
+<a itemprop='url' class=""  href="/projetos"   data-target="#">Apresentação</a>
+
+</li>
+<li itemprop='name'  data-id="526" data-level="2">
+<a itemprop='url' class=""  href="/projetos/projetos-em-andamento"   data-target="#">Projetos em andamento </a>
+
+</li>
+<li itemprop='name'  data-id="527" data-level="2">
+<a itemprop='url' class=""  href="/projetos/projetos-finalizados"   data-target="#">Projetos finalizados </a>
+
+</li>
+<li itemprop='name'  data-id="528" data-level="2">
+<a itemprop='url' class=""  href="/projetos/iniciativas-parceiras"   data-target="#">Iniciativas parceiras </a>
+
+</li>
+</ul>
+</div></div>
+</div>
+</div></div>
+</li>
+<li itemprop='name'  data-id="250" data-level="1">
+<a itemprop='url' class=""  href="https://eventos2.fnp.org.br"   data-target="#">Eventos</a>
+
+</li>
+<li itemprop='name'  data-id="476" data-level="1">
+<a itemprop='url' class=""  href="/transparencia"   data-target="#">Transparência </a>
+
+</li>
+<li itemprop='name'  data-id="522" data-level="1">
+<a itemprop='url' class=""  href="https://www.tendencias.fnp.org.br/" target="_blank"   data-target="#">Planos de governo</a>
+
+</li>
+</ul>
+</div>
+
+		</nav>
+    <!-- //NAVBAR MAIN -->
+
+	</div>
+</header>
+<!-- //MAIN NAVIGATION -->
+
+
+<div class="page-masthead">
+	
+			<div class="row-feature  destaque col-lg-12 " id="Mod121"><div class="container"><div class="row row-feature-ct">
+<div id="bn-principal" class="bannergroup destaque col-lg-12">
+	<a href="#" class="btn btn-default" data-target="#slider-banner" data-toggle="collapse" data-parent="#bn-principal" aria-expanded="true" aria-controls="demo" ><i class="fa fa-chevron-up"></i></a>
+
+<div id="slider-banner" class="carousel slide collapse in">
+  
+  <!-- Carousel items -->
+  <div class="carousel-inner">
+  	
+	<div id="item-0" class="banneritem item 0 active">
+		
+																																																															<a
+							href="/component/banners/click/419" target="_blank"
+							title="galeria destaque">
+							<img
+								src="https://fnp.org.br/images/Galeria_de_fotos_FNP_Prancheta_1_Prancheta_1_Prancheta_1.png"
+								alt="galeria destaque"
+																							/>
+						</a>
+																<div class="clr"></div>
+	</div>
+</div>
+ <!-- Carousel nav -->
+ 
+ <ol class="carousel-indicators">
+  			      </ol>
+	
+	</div>
+ 
+
+</div></div></div></div>
+	</div>
+
+
+
+	
+	
+	<!-- SPOTLIGHT 1 -->
+	<div class="wrap t3-sl t3-sl-1">
+    <div class="container">
+  			<!-- SPOTLIGHT -->
+	<div class="t3-spotlight t3-spotlight-1  row">
+					<div class=" col-lg-6 col-md-6 col-sm-6 col-xs-6">
+								<div class="t3-module module noticias " id="Mod144"><div class="module-inner"><h3 class="module-title "><span>Notícias Recentes</span></h3><div class="module-ct">
+<div id="k2ModuleBox144" class="k2ItemsBlock  noticias">
+
+
+<!--  PRIMEIRO E SEGUNDO ITEM - SLIDER -->
+  <div class="slider-ultimas">
+    <div id="carousel-noticias" class="carousel slide" data-ride="carousel">
+        <div class="carousel-inner">
+                                      <div class="item active lastSlide"> 
+      
+                  <!--Imagem (se tiver imagem no intro/fulltext) -->
+                                    <!--Imagem direto do K2 (quando NÃO tiver imagem no intro/fulltext) -->
+                     <!-- uso do contador_img-->
+                      <div class="imgItem">
+                        <a class="moduleItemImage" href="/noticias/item/3646-fnp-integra-comite-nacional-para-a-promocao-da-cultura-exportadora" title="Continue lendo &quot;FNP integra Comitê Nacional para a Promoção da Cultura Exportadora&quot;">
+                          <img src="/media/k2/items/cache/3283e7e644a6217fcd0e7a3b8eae47e6_M.jpg" alt="FNP integra Comitê Nacional para a Promoção da Cultura Exportadora"/>
+                        </a>
+                      </div>
+                                      <!-- end else-->
+                  
+                    <!-- Data de criação -->
+                                          <span class="moduleItemDateCreated">24/10/25</span>
+                                        
+                    <!-- Título -->
+                                          <h4><a class="moduleItemTitle" href="/noticias/item/3646-fnp-integra-comite-nacional-para-a-promocao-da-cultura-exportadora">
+                            <!--Manipulação de strings para limitar o tamanho do titulo e nao cortar a palavra no meio-->
+                            FNP integra Comitê Nacional para a Promoção da Cultura Exportadora                      </a></h4>
+                                
+                  <!-- Leia mais -->
+                          
+                </div>
+                                                              <div class="item lastSlide"> 
+      
+                  <!--Imagem (se tiver imagem no intro/fulltext) -->
+                                    <!--Imagem direto do K2 (quando NÃO tiver imagem no intro/fulltext) -->
+                     <!-- uso do contador_img-->
+                      <div class="imgItem">
+                        <a class="moduleItemImage" href="/noticias/item/3645-fnp-participa-do-lancamento-do-programa-municipio-mais-seguro" title="Continue lendo &quot;FNP participa do lançamento do Programa Município Mais Seguro&quot;">
+                          <img src="/media/k2/items/cache/ad18d219429f3ba3bf197068408f17ae_M.jpg" alt="FNP participa do lançamento do Programa Município Mais Seguro"/>
+                        </a>
+                      </div>
+                                      <!-- end else-->
+                  
+                    <!-- Data de criação -->
+                                          <span class="moduleItemDateCreated">22/10/25</span>
+                                        
+                    <!-- Título -->
+                                          <h4><a class="moduleItemTitle" href="/noticias/item/3645-fnp-participa-do-lancamento-do-programa-municipio-mais-seguro">
+                            <!--Manipulação de strings para limitar o tamanho do titulo e nao cortar a palavra no meio-->
+                            FNP participa do lançamento do Programa Município Mais Seguro                      </a></h4>
+                                
+                  <!-- Leia mais -->
+                          
+                </div>
+                                                              <div class="item lastSlide"> 
+      
+                  <!--Imagem (se tiver imagem no intro/fulltext) -->
+                                    <!--Imagem direto do K2 (quando NÃO tiver imagem no intro/fulltext) -->
+                     <!-- uso do contador_img-->
+                      <div class="imgItem">
+                        <a class="moduleItemImage" href="/noticias/item/3644-ir-fnp-faz-ressalvas-ao-pl-que-trata-da-isencao" title="Continue lendo &quot;Isenção do IR: FNP faz ressalvas ao Projeto de Lei durante audiência pública&quot;">
+                          <img src="/media/k2/items/cache/048e752c64cf593538ebd02b789f68f2_M.jpg" alt="Isenção do IR: FNP faz ressalvas ao Projeto de Lei durante audiência pública"/>
+                        </a>
+                      </div>
+                                      <!-- end else-->
+                  
+                    <!-- Data de criação -->
+                                          <span class="moduleItemDateCreated">22/10/25</span>
+                                        
+                    <!-- Título -->
+                                          <h4><a class="moduleItemTitle" href="/noticias/item/3644-ir-fnp-faz-ressalvas-ao-pl-que-trata-da-isencao">
+                            <!--Manipulação de strings para limitar o tamanho do titulo e nao cortar a palavra no meio-->
+                            Isenção do IR: FNP faz ressalvas ao Projeto de Lei durante audiência pública                      </a></h4>
+                                
+                  <!-- Leia mais -->
+                          
+                </div>
+                                                                                                            </div>
+        <ol class="carousel-indicators">
+                                    <li data-target="#carousel-noticias" data-slide-to="0" class="active"></li>
+                                                <li data-target="#carousel-noticias" data-slide-to="1" class=""></li>
+                                                <li data-target="#carousel-noticias" data-slide-to="2" class=""></li>
+                                                                                                </ol>
+      </div>
+  </div>
+
+    <!-- ITENS FORA DO SLIDER -->
+  <ul>
+                                         <!-- verficar se são os itens 4,5 e 6 na ordenação-->  
+        <li class="odd">
+    
+                      <span class="moduleItemDateCreated">20/10/25</span>
+                
+                    <!--Manipulação de strings para limitar o tamanho do titulo e nao cortar a palavra no meio-->
+            <h4><a class="moduleItemTitle" href="/noticias/item/3643-procuradores-gerais-discutem-inovacao-seguranca-publica-e-execucao-fiscal-em-salvador">Procuradores-gerais discutem inovação, segurança e execução fiscal em Salvador</a></h4>
+            
+                    <div class="clr"></div>
+        </li>
+                 <!-- verficar se são os itens 4,5 e 6 na ordenação-->  
+        <li class="even">
+    
+                      <span class="moduleItemDateCreated">17/10/25</span>
+                
+                    <!--Manipulação de strings para limitar o tamanho do titulo e nao cortar a palavra no meio-->
+            <h4><a class="moduleItemTitle" href="/noticias/item/3642-fnp-assina-carta-de-governanca-global-na-cupula-mundial-metropolitana-2025">FNP assina Carta de Governança Global na Cúpula Mundial Metropolitana 2025</a></h4>
+            
+                    <div class="clr"></div>
+        </li>
+                 <!-- verficar se são os itens 4,5 e 6 na ordenação-->  
+        <li class="odd lastItem">
+    
+                      <span class="moduleItemDateCreated">17/10/25</span>
+                
+                    <!--Manipulação de strings para limitar o tamanho do titulo e nao cortar a palavra no meio-->
+            <h4><a class="moduleItemTitle" href="/noticias/item/3641-fnp-institui-o-forum-nacional-de-gestoras-municipais-de-politicas-para-mulheres">FNP institui o Fórum Nacional de Gestoras Municipais de Políticas para Mulheres</a></h4>
+            
+                    <div class="clr"></div>
+        </li>
+              <li class="clearList"></li>
+  </ul>
+
+ <!-- FIM DO PRIMEIRO IF DO CODIGO-->
+  
+      <a class="moduleCustomLink" href="/noticias" title="+ notícias">+ notícias</a>
+  
+  
+</div></div></div></div>
+							</div>
+					<div class=" col-lg-6 col-md-6 col-sm-6 col-xs-6">
+								<div class="t3-module module publicidade b1-4x " id="Mod104"><div class="module-inner"><div class="module-ct"><div class="bannergroup publicidade b1-4x">
+
+
+	<div class="banneritem-0">
+																																																															<a
+							href="/component/banners/click/425" target="_blank"
+							title="88ª Reunião Geral">
+							<img
+								src="https://fnp.org.br/images/banners/Banner_88RG.png"
+								alt="88ª Reunião Geral"
+																							/>
+						</a>
+																<div class="clr"></div>
+	</div>
+
+	<div class="banneritem-1">
+																																																															<a
+							href="/component/banners/click/420" target="_blank"
+							title="galeria publicidade">
+							<img
+								src="https://fnp.org.br/images/banners/galeria_publicidade.jpg"
+								alt="galeria publicidade"
+																							/>
+						</a>
+																<div class="clr"></div>
+	</div>
+
+	<div class="banneritem-2">
+																																																															<a
+							href="/component/banners/click/424" target="_blank"
+							title="Pesquisa sobre emendas de vereadores">
+							<img
+								src="https://fnp.org.br/images/banners/Pesquisa_FNP_Emendas_Vereadores2.jpeg"
+								alt="Pesquisa sobre emendas de vereadores"
+																							/>
+						</a>
+																<div class="clr"></div>
+	</div>
+
+	<div class="banneritem-3">
+																																																															<a
+							href="/component/banners/click/423" target="_blank"
+							title="Impacto Isenção IR">
+							<img
+								src="https://fnp.org.br/images/banners/banner_lateral_do_site_IR.png"
+								alt="Impacto Isenção IR"
+																							/>
+						</a>
+																<div class="clr"></div>
+	</div>
+
+</div></div></div></div>
+							</div>
+			</div>
+<!-- SPOTLIGHT -->
+    </div>
+	</div>
+	<!-- //SPOTLIGHT 1 -->
+
+
+  	
+<!-- SLIDESHOW -->
+
+<div class="atalhos ">
+	<div class="container">
+		<div class="row-fluid">
+			<ul class="nav nav-pills col-lg-9 col-md-9 col-sm-9 col-xs-9">
+<li class="item-115"><a href="http://multimidia.fnp.org.br/" class="btn btn-default" target="_blank" rel="noopener noreferrer"><img src="/images/nav_imagens.png" alt="Imagens" /><span class="image-title">Imagens</span> </a></li><li class="item-116"><a href="http://multimidia.fnp.org.br/videos" class=" btn btn-default" target="_blank" rel="noopener noreferrer"><img src="/images/nav_videos.png" alt="Vídeos" /><span class="image-title">Vídeos</span> </a></li><li class="item-117"><a href="http://multimidia.fnp.org.br/audios" class="btn btn-default" target="_blank" rel="noopener noreferrer"><img src="/images/nav_audios.png" alt="Áudios" /><span class="image-title">Áudios</span> </a></li><li class="item-118"><a href="http://multimidia.fnp.org.br/biblioteca/publicacoes" class="btn btn-default"><img src="/images/nav_publicacoes.png" alt="Publicações" /><span class="image-title">Publicações</span> </a></li><li class="item-119"><a href="https://www.facebook.com/FrenteNacionaldePrefeitos" class="btn btn-default oculto" target="_blank" rel="noopener noreferrer"><img src="/images/nav_facebook.png" alt="Facebook" /><span class="image-title">Facebook</span> </a></li><li class="item-120"><a href="https://twitter.com/FNPrefeitos" class="btn btn-default oculto" target="_blank" rel="noopener noreferrer"><img src="/images/logos/x-twitter.png" alt="X-Twitter" /><span class="image-title">X-Twitter</span> </a></li><li class="item-121"><a href="https://www.instagram.com/fnprefeitos" class="btn btn-default oculto" target="_blank" rel="noopener noreferrer"><img src="/images/logos/instagram.png" alt="Instagram" /><span class="image-title">Instagram</span> </a></li><li class="item-122"><a href="https://www.youtube.com/tvfnp" class="btn btn-default oculto" target="_blank" rel="noopener noreferrer"><img src="/images/logos/youtube-play.png" alt="Youtube" /><span class="image-title">Youtube</span> </a></li><li class="item-520"><a href="https://www.flickr.com/photos/fnprefeitos/albums" class="btn btn-default oculto"><img src="/images/logos/flickr.png" alt="Flickr" /><span class="image-title">Flickr</span> </a></li><li class="item-521"><a href="https://www.linkedin.com/company/70076974/admin/feed/posts/" class="btn btn-default oculto"><img src="/images/logos/linkedin.png" alt="LinkedIn" /><span class="image-title">LinkedIn</span> </a></li></ul>
+<div class="bannergroup horizontais b1-4x">
+
+
+</div><div class="bannergroup social col-lg-3 col-md-3 col-sm-3 col-xs-3">
+
+	<div class="banneritem">
+										<a href="/component/banners/click/2" title="Facebook" target="_blank"><i class="fa fa-facebook"></i></a>				<div class="clr"></div>
+	</div>
+	<div class="banneritem">
+										<a href="/component/banners/click/3" title="Instagram" target="_blank"><i class="fa fa-instagram"></i></a>				<div class="clr"></div>
+	</div>
+	<div class="banneritem">
+										<a href="/component/banners/click/5" title="Youtube" target="_blank"><i class="fa fa-youtube-play"></i></a>				<div class="clr"></div>
+	</div>
+	<div class="banneritem">
+										<a href="/component/banners/click/383" title="Flickr" target="_blank"><i class="fa fa-flickr"></i></a>				<div class="clr"></div>
+	</div>
+	<div class="banneritem">
+										<a href="/component/banners/click/384" title="LinkedIn" target="_blank"><i class="fa fa-linkedin"></i></a>				<div class="clr"></div>
+	</div>
+
+</div>
+<div class="bannergroup publicidade b1-4x horizontal">
+
+
+	<div class="banneritem-0">
+																																																															<a
+							href="/component/banners/click/408" target="_blank"
+							title="Multicidades 2025">
+							<img
+								src="https://fnp.org.br/images/banners/225x145/banner_FNP_multicidades_v1.png"
+								alt="Multicidades 2025"
+																							/>
+						</a>
+																<div class="clr"></div>
+	</div>
+
+	<div class="banneritem-1">
+																																																															<a
+							href="/component/banners/click/418" target="_blank"
+							title="Conheça a GeoReDUS">
+							<img
+								src="https://fnp.org.br/images/banners/Banner_lateral_site_4.jpg"
+								alt="Conheça a GeoReDUS"
+																							/>
+						</a>
+																<div class="clr"></div>
+	</div>
+
+	<div class="banneritem-2">
+																																																															<a
+							href="/component/banners/click/412" target="_blank"
+							title="canal_whatsapp">
+							<img
+								src="https://fnp.org.br/images/banners/21032025_banner_SigaOCanalFNPWhatsApp_menor.jpg"
+								alt="canal_whatsapp"
+																							/>
+						</a>
+																<div class="clr"></div>
+	</div>
+
+	<div class="banneritem-3">
+																																																															<a
+							href="/component/banners/click/415" target="_blank"
+							title="CASD_87">
+							<img
+								src="https://fnp.org.br/images/casd87.jpg"
+								alt="CASD_87"
+																							/>
+						</a>
+																<div class="clr"></div>
+	</div>
+
+</div>
+		</div>
+	</div>
+</div>
+
+<!-- //SLIDESHOW -->
+
+
+
+	
+
+<div id="t3-mainbody" class="container t3-mainbody">
+	<div class="row">
+	
+
+		
+		<!-- MAIN CONTENT -->
+		<div id="t3-content" class="t3-content col-xs-12">
+			
+						<div class="blog-featured">
+
+
+
+
+</div>
+
+			
+		</div>
+		<!-- //MAIN CONTENT -->
+		
+		
+
+	</div>
+</div> 
+
+
+  
+
+	<!-- SPOTLIGHT 2 -->
+	<div class="wrap t3-sl t3-sl-2">
+	    <div class="container">
+		    	  		<div class="spot1 col-lg-12 col-md-12 col-sm-12 col-xs-12">
+				<div class="t3-module modulemod-destaque noticias boaspraticas " id="Mod125"><div class="module-inner"><h3 class="module-title "><span>Boas práticas</span></h3><div class="module-ct">
+<div id="k2ModuleBox125" class="k2ItemsBlock mod-destaque noticias boaspraticas">
+
+	
+		<!--	ITENS DESTACADOS -->
+
+		<ul>
+			 				 <!-- verificar se o item e destacado -->
+					<li>
+											 <!-- uso do contador-->
+							<div class="imgItem">
+								<a class="moduleItemImage" href="/component/k2/item/3068-com-nova-rua-completa-jundiai-torna-area-da-infancia-mais-confortavel-e-segura"
+									 title="Continue lendo &quot;Com nova rua completa, Jundiaí torna área da infância mais confortável e segura&quot;">
+									<img src="/media/k2/items/cache/eb8c0a46c2085216dea7d19f92a60fd7_M.jpg"
+											 alt="Com nova rua completa, Jundiaí torna área da infância mais confortável e segura"/>
+								</a>
+							</div>
+													<div class="imgCreditsHome">
+								Foto: Bruno Batista/WRI Brasil							</div>
+											<!-- end else-->
+
+					
+											<h4><a class="moduleItemTitle" href="/component/k2/item/3068-com-nova-rua-completa-jundiai-torna-area-da-infancia-mais-confortavel-e-segura">Com nova rua completa, Jundiaí torna área da infância mais confortável e segura</a>
+						</h4>
+					
+											<div class="moduleItemIntrotext">
+															Jundiaí (SP) implementou seu primeiro projeto-piloto													</div>
+					
+					
+									 <!-- endif que verifica se esta destacado -->
+
+				</li>
+							 <!-- verificar se o item e destacado -->
+					<li>
+											 <!-- uso do contador-->
+							<div class="imgItem">
+								<a class="moduleItemImage" href="/component/k2/item/2865-acessocidades-pesquisa-origem-e-destino-traca-perfil-de-passageiros-em-recife"
+									 title="Continue lendo &quot;AcessoCidades – Pesquisa Origem e Destino traça perfil de passageiros em Recife&quot;">
+									<img src="/media/k2/items/cache/eade699de38bbb3b3362155b382fcf17_M.jpg"
+											 alt="AcessoCidades – Pesquisa Origem e Destino traça perfil de passageiros em Recife"/>
+								</a>
+							</div>
+													<div class="imgCreditsHome">
+								Foto: Andréa Rêgo Barros - Prefeitura de Recife/PE 							</div>
+											<!-- end else-->
+
+					
+											<h4><a class="moduleItemTitle" href="/component/k2/item/2865-acessocidades-pesquisa-origem-e-destino-traca-perfil-de-passageiros-em-recife">AcessoCidades – Pesquisa Origem e Destino traça perfil de passageiros em Recife</a>
+						</h4>
+					
+											<div class="moduleItemIntrotext">
+															Iniciativa está detalhada na página 291 do Guia de Boas													</div>
+					
+					
+									 <!-- endif que verifica se esta destacado -->
+
+				</li>
+							 <!-- verificar se o item e destacado -->
+					<li>
+											 <!-- uso do contador-->
+							<div class="imgItem">
+								<a class="moduleItemImage" href="/component/k2/item/2862-acessocidades-plano-contribui-para-promover-seguranca-para-pedestres-em-fortaleza"
+									 title="Continue lendo &quot;AcessoCidades – Plano contribui para promover segurança para pedestres em Fortaleza&quot;">
+									<img src="/media/k2/items/cache/acba5881e247573903b998095d66b2d9_M.jpg"
+											 alt="AcessoCidades – Plano contribui para promover segurança para pedestres em Fortaleza"/>
+								</a>
+							</div>
+													<div class="imgCreditsHome">
+								Foto: Prefeitura Municipal de Fortaleza/CE							</div>
+											<!-- end else-->
+
+					
+											<h4><a class="moduleItemTitle" href="/component/k2/item/2862-acessocidades-plano-contribui-para-promover-seguranca-para-pedestres-em-fortaleza">AcessoCidades – Plano contribui para promover segurança para pedestres em Fortaleza</a>
+						</h4>
+					
+											<div class="moduleItemIntrotext">
+															Iniciativa está detalhada na página 240 do Guia de Boas													</div>
+					
+					
+									 <!-- endif que verifica se esta destacado -->
+
+				</li>
+							 <!-- verificar se o item e destacado -->
+					<li>
+											 <!-- uso do contador-->
+							<div class="imgItem">
+								<a class="moduleItemImage" href="/component/k2/item/2778-parauapebas-promove-turismo-local-por-meio-de-concurso-fotografico"
+									 title="Continue lendo &quot;Parauapebas promove turismo local por meio de concurso fotográfico&quot;">
+									<img src="/media/k2/items/cache/d9ea00cd3cf996dd26b72b097a7da9f0_M.jpg"
+											 alt="Parauapebas promove turismo local por meio de concurso fotográfico"/>
+								</a>
+							</div>
+											<!-- end else-->
+
+					
+											<h4><a class="moduleItemTitle" href="/component/k2/item/2778-parauapebas-promove-turismo-local-por-meio-de-concurso-fotografico">Parauapebas promove turismo local por meio de concurso fotográfico</a>
+						</h4>
+					
+											<div class="moduleItemIntrotext">
+															A iniciativa “Um olhar sobre Paruapebas” visa													</div>
+					
+					
+									 <!-- endif que verifica se esta destacado -->
+
+				</li>
+					</ul>
+
+	 <!-- FIM DO PRIMEIRO IF DO CODIGO-->
+
+	
+	
+</div></div></div></div>
+	  		</div>
+	  	    	  	    	  		<!-- <div class="t3-module spot2 col-lg-6 col-md-6 col-sm-6 col-xs-6">
+		  		<div class="agenda">
+		  		     <h3 class="module-title">Agenda</h3>
+					<div id="tabagenda" class="tab-agenda" role="tabpanel">
+						<ul class="nav nav-tabs" role="tablist">
+							<li class="active" role="presentation">
+								<a href="#agenda1" aria-controls="agenda1" role="tab" data-toggle="tab">
+									Agenda
+								</a>
+							</li>
+							<<li role="presentation">
+								<a href="#agenda2" aria-controls="agenda2" role="tab" data-toggle="tab">
+									Agenda Internacional
+								</a>
+							</li> 
+						</ul>
+						<div class="tab-content">
+							<div role="tabpnael" class="tab-pane fade in active" id="agenda1">
+								<div class="row-fluid">
+									<div class="col-lg-6">
+										<div class="t3-module module " id="Mod128"><div class="module-inner"><div class="module-ct"><div id="loading">
+	<div class="iconeajax"></div>
+</div>
+	
+<div id="calendario-toggle" class="calendario" role="tab">
+	<h3 class="module-title">
+		<a href="#calendario-content" class="calendario-link" data-toggle="collapse" data-parent="#calendario-toggle" aria-expanded="true" aria-controls="calendario-content">
+			Calendário 
+			<i class="fa fa-chevron-up btn btn-default pull-right"></i>
+		</a>
+	</h3>
+	<div id="calendario-content" class="calendario-inner collapse in" role="tabpanel" aria-labelledby="headingCalendario">
+		<script>
+			jQuery(document).ready(function() {
+				jQuery('#calendari_lateral1').bic_calendar({
+		        	enableSelect: true,
+		            multiSelect: true,
+		            showDays: true,
+		            displayMonthController: true,
+		            displayYearController: false,
+		            reqAjax: {
+		                type: 'get',
+		                url: 'index.php?option=com_agenda&view=agenda&format=json&mes=0&ano=0'
+					}
+				});
+			});
+		</script>
+		</div>
+	<div id="calendari_lateral1">	
+	</div>
+</div>
+<a class="calendario-veja-mais" href="/agenda/">(+) Veja agenda completa</a></div></div></div>
+									</div>
+									<div class="col-lg-6">
+										
+<div class="lista-agenda items">
+    <div class="items_list">
+                 </div>
+</div>
+									</div>
+								</div>
+							</div>
+							<!-- <div role="tabpnael" class="tab-pane fade" id="agenda2">
+								<div class="row-fluid">
+									<div class="col-lg-6">
+										
+									</div>
+									<div class="col-lg-6">
+										
+									</div>
+								</div>
+							</div> 
+						</div>
+					</div>
+		  		</div>
+		  	</div>-->
+		  		    </div>
+	</div>
+	<!-- //SPOTLIGHT 2 -->
+
+<!-- <script>
+	$('#tabagenda a').click(function (e) {
+	  e.preventDefault()
+	  $(this).tab('show')
+	})
+</script> -->
+
+  
+	<!-- SPOTLIGHT 2 -->
+	<div class="wrap t3-sl t3-sl-3">
+    <div class="container">
+		  	<!-- SPOTLIGHT -->
+	<div class="t3-spotlight t3-spotlight-3  row">
+					<div class=" col-lg-12 col-md-12 col-sm-12 col-xs-12">
+								<div class="t3-module module artigos " id="Mod124"><div class="module-inner"><h3 class="module-title "><span>Artigos</span></h3><div class="module-ct">
+
+<div id="myCarousel4" data-interval="12000" class="carousel slide   artigos">
+			<div class="carousel-inner">
+				
+				<div class="item active"><!-- Este if verifica se o índice é 0 e inclui a class active, para aparecer a primeira imagem do slider -->
+	<div class="col-lg-5 col-md-5 col-sm-5 col-xs-12" >
+	      <div class="moduleItemTags">
+      	<b>Tags:</b>
+                <a href="/component/k2/itemlist/tag/precatórios">precatórios</a>
+              </div>
+                  <div class="moduleItemDateCreated">Artigo escrito em 15/08/25</div>
+      
+
+    <div class="topocontent"></div>	
+  </div>
+	<div class="fala col-lg-7 col-md-7 col-sm-7 col-xs-12">	
+				<div class="titulo-artigo">
+      <a class="moduleItemTitle" href="/component/k2/item/3588-pec-dos-precatorios-e-o-destrave-do-orcamento-municipal">
+      	PEC dos Precatórios e o destrave do orçamento municipal      </a></div>
+    					<div class="moduleItemIntrotext">
+								Por Gilvann Ferreira, prefeito de Santo André/SP e vice-presidente de Precatórios da FNP A aprovação da PEC 66 pela Câmara dos Deputados representa uma virada concreta para as cidades brasileiras. Ao limitar o impacto dos precatórios no [...]            	  <span style="display:block; font-family:robotoslab; font-size:12px; font-style:normal; font-weight:bolder; margin-top:6px;">
+				<a class="moduleItemReadMore" href="/component/k2/item/3588-pec-dos-precatorios-e-o-destrave-do-orcamento-municipal">
+										LEIA MAIS
+				</a>
+            	  </span>
+			</div>
+			
+	</div>
+</div>
+				
+				<div class="item "><!-- Este if verifica se o índice é 0 e inclui a class active, para aparecer a primeira imagem do slider -->
+	<div class="col-lg-5 col-md-5 col-sm-5 col-xs-12" >
+	            <div class="moduleItemDateCreated">Artigo escrito em 17/06/25</div>
+      
+
+    <div class="topocontent"></div>	
+  </div>
+	<div class="fala col-lg-7 col-md-7 col-sm-7 col-xs-12">	
+				<div class="titulo-artigo">
+      <a class="moduleItemTitle" href="/component/k2/item/3547-violencia-de-terno-e-gravata">
+      	Violência de terno e gravata      </a></div>
+    					<div class="moduleItemIntrotext">
+								Márcia Conrado - Prefeita de Serra Talhada (PE) e presidente da Comissão de Prefeitas da Frente Nacional de Prefeitas e Prefeitos (FNP)Priscila Gambale - Prefeita de Ferraz de Vasconcelos (SP) e vice-presidente de Primeira Infância e [...]            	  <span style="display:block; font-family:robotoslab; font-size:12px; font-style:normal; font-weight:bolder; margin-top:6px;">
+				<a class="moduleItemReadMore" href="/component/k2/item/3547-violencia-de-terno-e-gravata">
+										LEIA MAIS
+				</a>
+            	  </span>
+			</div>
+			
+	</div>
+</div>
+				
+				<div class="item "><!-- Este if verifica se o índice é 0 e inclui a class active, para aparecer a primeira imagem do slider -->
+	<div class="col-lg-5 col-md-5 col-sm-5 col-xs-12" >
+	      <div class="moduleItemTags">
+      	<b>Tags:</b>
+                <a href="/component/k2/itemlist/tag/FNP">FNP</a>
+                <a href="/component/k2/itemlist/tag/Municípios%20Brasileiros">Municípios Brasileiros</a>
+                <a href="/component/k2/itemlist/tag/Municipalismo">Municipalismo</a>
+              </div>
+                  <div class="moduleItemDateCreated">Artigo escrito em 03/06/25</div>
+      
+
+    <div class="topocontent"></div>	
+  </div>
+	<div class="fala col-lg-7 col-md-7 col-sm-7 col-xs-12">	
+				<div class="titulo-artigo">
+      <a class="moduleItemTitle" href="/component/k2/item/3532-a-importancia-da-coexistencia-de-associacoes-de-grandes-e-pequenas-cidades">
+      	A importância da coexistência de associações de grandes e pequenas cidades      </a></div>
+    					<div class="moduleItemIntrotext">
+								Margarida Salomão, Prefeita de Juiz de Fora e secretária-geral da FNPRodrigo Neves, Prefeito de Niterói e vice-presidente de Relações Internacionais da FNP No Brasil e no mundo, temos assistido ao crescimento na oferta de políticas públicas [...]            	  <span style="display:block; font-family:robotoslab; font-size:12px; font-style:normal; font-weight:bolder; margin-top:6px;">
+				<a class="moduleItemReadMore" href="/component/k2/item/3532-a-importancia-da-coexistencia-de-associacoes-de-grandes-e-pequenas-cidades">
+										LEIA MAIS
+				</a>
+            	  </span>
+			</div>
+			
+	</div>
+</div>
+					</div>
+	<!-- Indicadores 
+	<div class="navegar-item">
+		<ol class="carousel-indicators">
+							<li class="navitem active" data-slide-to="0" data-target="#myCarousel3"></li>
+							<li class="navitem " data-slide-to="1" data-target="#myCarousel3"></li>
+							<li class="navitem " data-slide-to="2" data-target="#myCarousel3"></li>
+					</ol>
+	</div> -->
+
+		<!-- Controles -->
+		<a class="left carousel-control" href="#myCarousel4" role="button" data-slide="prev">
+			<span class="fa fa-chevron-left"></span>
+		</a>
+
+		<a class="right carousel-control" href="#myCarousel4" role="button" data-slide="next">
+			<span class="fa fa-chevron-right"></span>
+		</a>
+	</div></div></div></div>
+							</div>
+			</div>
+<!-- SPOTLIGHT -->
+    </div>
+	</div>
+	<!-- //SPOTLIGHT 2 -->
+
+
+	
+<!-- BACK TOP TOP BUTTON -->
+<div id="back-to-top" data-spy="affix" data-offset-top="300" class="back-to-top affix-top">
+  <button class="btn btn-primary" title="Back to Top"><i class="fa fa-caret-up"></i></button>
+</div>
+<script type="text/javascript">
+(function($) {
+	// Back to top
+	$('#back-to-top').on('click', function(){
+		$("html, body").animate({scrollTop: 0}, 500);
+		return false;
+	});
+})(jQuery);
+</script>
+<!-- BACK TO TOP BUTTON -->
+
+<!-- FOOTER -->
+<footer id="t3-footer" class="wrap t3-footer">
+
+			<!-- FOOTER SPOTLIGHT 
+		<div class="container hidden-xs">
+		-->
+		<div class="container">
+				<!-- SPOTLIGHT -->
+	<div class="t3-spotlight t3-footer-sl  row">
+					<div class=" col-lg-6 col-md-6 col-sm-6 col-xs-12">
+								<div class="t3-module module dadosfnp " id="Mod123"><div class="module-inner"><h3 class="module-title "><span>Contato</span></h3><div class="module-ct">
+
+<div class="custom dadosfnp"  >
+	<dl class="dl-horizontal">
+<dt></dt>
+<dd>Venâncio Shopping - Setor Comercial Sul, Bloco B50, 8º andar, sala 827, Brasília/DF</dd>
+</dl>
+<dl class="dl-horizontal">
+<dt></dt>
+<dd><a href="mailto:secretaria@fnp.org.br">secretaria@fnp.org.br</a></dd>
+</dl>
+<dl class="dl-horizontal">
+<dt></dt>
+<dd><i class="fa fa-phone"> </i><a href="tel:+556130449800">61 3044.9800</a> | <a href="https://api.whatsapp.com/send/?phone=556130449800"><img src="/images/logos/whatsapp_icone.png" alt="whatsapp" height="14px" /> WhatsApp</a></dd>
+</dl>
+<div><a class="btn btn-default" href="/fnp/a-sede">Como chegar à sede da FNP</a></div></div>
+</div></div></div><div class="t3-module module social " id="Mod88"><div class="module-inner"><div class="module-ct"><div class="bannergroup social">
+
+	<div class="banneritem">
+										<a href="/component/banners/click/2" title="Facebook" target="_blank"><i class="fa fa-facebook"></i></a>				<div class="clr"></div>
+	</div>
+	<div class="banneritem">
+										<a href="/component/banners/click/3" title="Instagram" target="_blank"><i class="fa fa-instagram"></i></a>				<div class="clr"></div>
+	</div>
+	<div class="banneritem">
+										<a href="/component/banners/click/5" title="Youtube" target="_blank"><i class="fa fa-youtube-play"></i></a>				<div class="clr"></div>
+	</div>
+	<div class="banneritem">
+										<a href="/component/banners/click/383" title="Flickr" target="_blank"><i class="fa fa-flickr"></i></a>				<div class="clr"></div>
+	</div>
+	<div class="banneritem">
+										<a href="/component/banners/click/384" title="LinkedIn" target="_blank"><i class="fa fa-linkedin"></i></a>				<div class="clr"></div>
+	</div>
+
+</div>
+</div></div></div>
+							</div>
+					<div class=" col-lg-6 col-md-6 col-sm-6  col-xs-6 hidden-xs ">
+								<div class="t3-module module_menufooter " id="Mod92"><div class="module-inner"><div class="module-ct"><ul class="nav nav-pills nav-stacked menu_menurodape">
+<li class="item-101 default current active deeper dropdown parent"><a href="/" class=" dropdown-toggle" data-toggle="dropdown">FNP<em class="caret"></em></a><ul class="dropdown-menu"><li class="item-160"><a href="/fnp/historico" class="">Histórico e Visão</a></li><li class="item-245"><a href="https://multimidia.fnp.org.br/biblioteca/documentos/item/1259-diretoria-fnp-bienio-abril-2025-a-abril-2027" class="" target="_blank" rel="noopener noreferrer">Diretoria </a></li><li class="item-249"><a href="https://multimidia.fnp.org.br/biblioteca/documentos/item/1262-estatuto-da-fnp-aprovado-em-07-04-2025" class="">Estatuto </a></li><li class="item-356"><a href="/fnp/a-sede" class="">A Sede</a></li><li class="item-531"><a href="/fnp/municipios-filiados" class="">Municípios Filiados</a></li><li class="item-454"><a href="/stories" class="">Stories </a></li></ul></li><li class="item-246"><a href="/filie-se" class="">Filie-se</a></li><li class="item-107 deeper dropdown parent"><a href="#" class=" dropdown-toggle" data-toggle="dropdown">Internacional <em class="caret"></em></a><ul class="dropdown-menu"><li class="item-169"><a href="/internacional/coordenacao-internacional-do-fnp" class="">Coordenação Internacional da FNP</a></li><li class="item-170"><a href="/internacional/cooperacao-internacional-descentralizada" class="">Cooperação Internacional Descentralizada</a></li><li class="item-172"><a href="/internacional/instituicoes-e-redes-internacionais" class="">Instituições e Redes Internacionais</a></li></ul></li><li class="item-161"><a href="http://multimidia.fnp.org.br/" class="" target="_blank" rel="noopener noreferrer">Multimídia </a></li><li class="item-108"><a href="/publicacoes" class="">Publicações</a></li><li class="item-109 deeper dropdown parent"><a href="/projetos" class=" dropdown-toggle" data-toggle="dropdown">Projetos<em class="caret"></em></a><ul class="dropdown-menu"><li class="item-529"><a href="/projetos" class="">Apresentação </a></li><li class="item-526"><a href="/projetos/projetos-em-andamento" class="">Projetos em andamento</a></li><li class="item-527"><a href="/projetos/projetos-finalizados" class="">Projetos finalizados</a></li><li class="item-528"><a href="/projetos/iniciativas-parceiras" class="">Iniciativas parceiras</a></li></ul></li><li class="item-250"><a href="https://eventos2.fnp.org.br" class="">Eventos </a></li><li class="item-476"><a href="/transparencia" class="">Transparência</a></li><li class="item-522"><a href="https://www.tendencias.fnp.org.br/" class="" target="_blank" rel="noopener noreferrer">Planos de governo </a></li></ul>
+</div></div></div>
+							</div>
+			</div>
+<!-- SPOTLIGHT -->
+		</div>
+		<!-- //FOOTER SPOTLIGHT -->
+	
+	<section class="t3-copyright">
+		<div class="container">
+			<div class="row">
+				<div class="logo-footer col-md-4">
+					<a href="/" title="Frente Nacional de Prefeitas e Prefeitos - FNP">
+						<img src="/templates/fnp/images/logofnpPB.png" alt="Frente Nacional de Prefeitas e Prefeitos - FNP" />
+					</a>
+				</div>
+				<div class="social col-md-4">
+					
+				</div>
+			     	
+			    <div class="tridia col-md-4 text-right">
+				   <span class="hidden">Desenvolvido por</span>
+				    <a target="_blank" title="Site da Trídia Criação" href="http://tridiacriacao.com/">
+				    	<img src="/templates/fnp/images/lg_tridia.png" alt="Produzido por Trídia Criação" />
+				    </a>
+				</div>
+			</div>
+		</div>
+	</section>
+	<div class="site">
+		<div class="container text-center">
+					<p><!--Frente Nacional de Prefeitas e Prefeitos-->Frente Nacional de Prefeitas e Prefeitos &copy; 2025 Todos os direitos reservados</p>
+		</div>
+	</div>
+
+</footer>
+
+<!-- //FOOTER -->
+
+</div>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-591DNSBRE8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-591DNSBRE8');
+</script>
+</body>
+</html>

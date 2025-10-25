@@ -1,0 +1,620 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>CMI Institucional - CMI Secovi</title>
+
+
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-153774193-1"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'UA-153774193-1');
+</script>
+    <!-- CSS -->
+    <link href="https://fonts.googleapis.com/css?family=Lato" rel="stylesheet">
+    <link rel="stylesheet" href="https://www.secovimg.com.br/assets/plugins/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://www.secovimg.com.br/assets/plugins/font-awesome/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://www.secovimg.com.br/assets/plugins/sky-forms/version-2.0.1/css/custom-sky-forms.css"/>
+
+    <link rel="stylesheet" href="https://www.secovimg.com.br/css/util.min.css">
+    <link rel="stylesheet" href="https://www.secovimg.com.br/css/estilo.css">
+    <!-- End CSS -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+
+    <!-- Barra Topo -->
+    <div class="barra_topo">
+        <div class="col-xs-12">
+            <a href="https://www.secovimg.com.br/area-do-associado.php" class="bt_area_topo"><i class="fa fa-user"></i> Área do
+                associado</a><a href="https://www.secovimg.com.br/area-do-aluno.php" class="bt_area_topo"><i
+                    class="fa fa-graduation-cap"></i> Área do aluno</a><a href="https://www.secovimg.com.br/anuncie-aqui.php"
+                                                                          class="bt_area_topo"><i
+                    class="fa fa-bullhorn"></i> Anuncie aqui</a>
+        </div>
+    </div>
+    <!-- End Barra Topo -->
+
+    <!-- Topo -->
+    <header>
+        <div class="base base-topo-100">
+
+            <div class="col-xs-12">
+                <div class="col-xs-12">
+                    <!-- Logomarca -->
+                    <div class="container-logo">
+                        <a href="https://www.secovimg.com.br/">
+                            <div class="logo">
+                                <img src="https://www.secovimg.com.br/imagens/logomarca.png" >
+                            </div>
+                        </a>
+                        <a href="https://www.secovimg.com.br/">
+                            <div class="logo2">
+                                <img src="https://www.secovimg.com.br/imagens/logo-fecomercio.png" >
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- End Logomarca -->
+
+                    <a class="bt-navbar" href="javascript:void(0)" id="show_side_menu"><i class="fa fa-bars"></i></a>
+
+                    <!-- Nav -->
+                    <nav id="side_menu">
+                        <ul>
+                            <li>
+                                <a href="https://www.secovimg.com.br/" >HOME</a>
+                            </li>
+                            <li class="menu_multinivel" id="dropdown_cmi">
+                                <ul id="nav">
+                                    <li class="padding-0">
+                                        <a href="#" class="text-white href_multinivel " onClick="cmi_toggle()">
+                                            CMI MG <i class="fa fa-angle-down" id="cmi_icon"></i>
+                                        </a>
+                                        <ul>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/cmi-institucional.php">INSTITUCIONAL</a>
+                                            </li>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/eventos.php">EVENTOS</a>
+                                            </li>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/cmi-diretoria.php">DIRETORIA</a>
+                                            </li>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/cmi-ex-presidentes.php">EX-PRESIDENTES</a>
+                                            </li>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/cmi-beneficios.php">BENEFÍCIOS</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <div class="dropdown">
+                                    <span class="nav_on">CMI MG</span>
+                                    <div class="dropdown-content">
+                                        <a href="https://www.secovimg.com.br/cmi-institucional.php">INSTITUCIONAL</a>
+                                        <a href="https://www.secovimg.com.br/eventos.php">EVENTOS</a>
+                                        <a href="https://www.secovimg.com.br/cmi-diretoria.php">DIRETORIA</a>
+                                        <a href="https://www.secovimg.com.br/cmi-ex-presidentes.php">EX-PRESIDENTES</a>
+                                        <a href="https://www.secovimg.com.br/cmi-beneficios.php">BENEFÍCIOS</a>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                            <li class="menu_multinivel" id="dropdown_secovi">
+                                <ul id="nav">
+                                    <li class="padding-0">
+                                        <a href="#" class="text-white href_multinivel " onClick="secovi_toggle()">
+                                            SECOVI MG <i class="fa fa-angle-down" id="secovi_icon"></i>
+                                        </a>
+                                        <ul>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/secovi-institucional.php">INSTITUCIONAL</a>
+                                            </li>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/secovi-diretoria.php">DIRETORIA</a>
+                                            </li>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/secovi-ex-presidentes.php">EX-PRESIDENTES</a>
+                                            </li>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/secovi-servicos.php">BENEFÍCIOS</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <div class="dropdown">
+                                    <span class="">SECOVI MG</span>
+                                    <div class="dropdown-content">
+                                        <a href="https://www.secovimg.com.br/secovi-institucional.php">INSTITUCIONAL</a>
+                                        <a href="https://www.secovimg.com.br/secovi-diretoria.php">DIRETORIA</a>
+                                        <a href="https://www.secovimg.com.br/secovi-ex-presidentes.php">EX-PRESIDENTES</a>
+                                        <a href="https://www.secovimg.com.br/secovi-servicos.php">BENEFÍCIOS</a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="menu_multinivel" id="dropdown_sindical">
+                                <ul id="nav">
+                                    <li class="padding-0">
+                                        <a href="#" class="text-white href_multinivel " onClick="sindical_toggle()">
+                                            ASSUNTOS SINDICAIS <i class="fa fa-angle-down" id="sindical_icon"></i>
+                                        </a>
+                                        <ul>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/assuntos-sindicais-contribuicoes.php">CONTRIBUIÇÕES</a>
+                                            </li>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/assuntos-sindicais-convencoes-coletivas.php">CONVENÇÕES
+                                                    COLETIVAS</a>
+                                            </li>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/assuntos-sindicais-tabelas-calculo.php">TABELAS DE
+                                                    CALCULO</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <div class="dropdown">
+                                    <span class="">ASSUNTOS SINDICAIS</span>
+                                    <div class="dropdown-content">
+                                        <a href="https://www.secovimg.com.br/assuntos-sindicais-contribuicoes.php">CONTRIBUIÇÕES</a>
+                                        <a href="https://www.secovimg.com.br/assuntos-sindicais-convencoes-coletivas.php">CONVENÇÕES
+                                            COLETIVAS</a>
+                                        <a href="https://www.secovimg.com.br/assuntos-sindicais-tabelas-calculo.php">TABELAS DE
+                                            CALCULO</a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="menu_multinivel" id="dropdown_unisecovi">
+                                <ul id="nav">
+                                    <li class="padding-0">
+                                        <a href="#" class="text-white href_multinivel " onClick="unisecovi_toggle()">
+                                            UNISECOVI MG <i class="fa fa-angle-down" id="unisecovi_icon"></i>
+                                        </a>
+                                        <ul>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/unisecovi-institucional.php">SOBRE</a>
+                                            </li>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/unisecovi-inscricoes.php">INSCRIÇÕES</a>
+                                            </li>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/unisecovi-corpo-docente.php">CORPO DOCENTE</a>
+                                            </li>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/unisecovi-galeria-de-cursos.php">GALERIA DE
+                                                    CURSOS</a>
+                                            </li>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/unisecovi-curso-tti.php">CURSO TTI</a>
+                                            </li>
+                                            <!-- <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/unisecovi-curso-ead.php">CURSOS EAD</a>
+                                            </li> -->
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <div class="dropdown">
+                                    <span class="">UNISECOVI MG</span>
+                                    <div class="dropdown-content">
+                                        <a href="https://www.secovimg.com.br/unisecovi-institucional.php">SOBRE</a>
+                                        <a href="https://www.secovimg.com.br/unisecovi-inscricoes.php">INSCRIÇÕES</a>
+                                        <a href="https://www.secovimg.com.br/unisecovi-corpo-docente.php">CORPO DOCENTE</a>
+                                        <a href="https://www.secovimg.com.br/unisecovi-galeria-de-cursos.php">GALERIA DE CURSOS</a>
+                                        <a href="https://www.secovimg.com.br/unisecovi-curso-tti.php">CURSO TTI</a>
+                                        <!-- <a href="https://www.secovimg.com.br/unisecovi-curso-ead.php">CURSOS EAD</a> -->
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="menu_multinivel" id="dropdown_pqex">
+                                <ul id="nav">
+                                    <li class="padding-0">
+                                        <a href="#" class="text-white href_multinivel " onClick="pqex_toggle()">
+                                            PQEX <i class="fa fa-angle-down" id="pqex_icon"></i>
+                                        </a>
+                                        <ul>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/pqex-sobre.php">SOBRE</a>
+                                            </li>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/pqex-regulamento.php">REGULAMENTO</a>
+                                            </li>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/pqex-ranking.php">RANKING</a>
+                                            </li>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/pqex-empresas-certificadas.php">EMPRESAS
+                                                    CERTIFICADAS</a>
+                                            </li>
+                                            <li class="li_menu_segundo_nivel">
+                                                <a href="https://www.secovimg.com.br/pqex-seja-patrocinador.php">SEJA PATROCINADOR</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <div class="dropdown">
+                                    <span class="">PQEX</span>
+                                    <div class="dropdown-content">
+                                        <a href="https://www.secovimg.com.br/pqex-sobre.php">SOBRE</a>
+                                        <a href="https://www.secovimg.com.br/pqex-regulamento.php">REGULAMENTO</a>
+                                        <a href="https://www.secovimg.com.br/pqex-ranking.php">RANKING</a>
+                                                                                <a href="https://www.secovimg.com.br/pqex-empresas-certificadas.php?ano=2025">EMPRESAS CERTIFICADAS</a>
+                                        <a href="https://www.secovimg.com.br/pqex-seja-patrocinador.php">SEJA PATROCINADOR</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="https://www.secovimg.com.br/data-secovi.php" >DATA SECOVI</a>
+                            </li>
+                            <li>
+                                <a href="https://www.secovimg.com.br/associados.php" >ASSOCIADAS</a>
+                            </li>
+
+
+                            <li id="some-associado">
+                                <a href="https://www.secovimg.com.br/area-do-associado.php" >ÁREA DO ASSOCIADO</a>
+                            </li>
+                            <!-- <li>
+                                <a href="https://www.secovimg.com.br/area-do-aluno.php" >ÁREA DO ALUNO</a>
+                            </li>
+                            <li>
+                                <a href="https://www.secovimg.com.br/anuncie-aqui.php" >ANUNCIE AQUI</a>
+                            </li> -->
+
+
+
+
+                            
+                            <li class="item_mobile">
+                                <a href="tel:3132437555"><i class="fa fa-phone"></i> Ligar <span
+                                        class="celular">3132437555</span></a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <!-- End Nav -->
+                </div>
+
+            </div>
+        </div>
+    </header>
+    <!-- End Topo -->
+
+
+
+
+
+
+<div class="banner_pgs back_tema_blue">
+	<img src="cms_imagens/banner_topo_3.jpg" border="0" />
+</div>
+
+<!-- Conteúdo -->
+<section class="wrap_base wrap_pg">
+    <div class="base base_container">
+        <div class="col-xs-12">
+            <h1 class="titulo_paginas titulo_tema_blue">CMI INSTITUCIONAL</h1>
+
+            <p dir="ltr" style="line-height:1.7999999999999998;margin-top:12pt;margin-bottom:12pt;"><span style="background-color: transparent; color: rgb(112, 113, 115); font-size: 14px; white-space: pre-wrap; text-align: justify;">A Câmara do Mercado Imobiliário e o Sindicato de Habitação - (CMI/Secovi-MG), são entidades de classe sem fins lucrativos, filiação política, partidária ou religiosa, que há 50  anos promovem soluções para o mercado imobiliário de Minas Gerais. </span></p><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;padding:0pt 0pt 8pt 0pt;"><span style="background-color: transparent; color: rgb(112, 113, 115); font-size: 14px; white-space: pre-wrap;">Atualmente, a CMI/Secovi-MG representa mais de 22 mil empresas nos segmentos de corretagem, administração de imóveis, incorporação de imóveis, administração de condomínios e loteadoras. </span></p><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;padding:0pt 0pt 8pt 0pt;"><span style="background-color: transparent; color: rgb(112, 113, 115); font-size: 14px; white-space: pre-wrap;">Fazer parte da CMI/Secovi-MG é contar com um apoio de entidades que defendem sempre os seus interesses. </span></p><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;padding:0pt 0pt 8pt 0pt;"><span style="background-color: transparent; color: rgb(112, 113, 115); font-size: 14px; white-space: pre-wrap;">Quando sete empresários do setor imobiliário de Belo Horizonte se reuniram, em 1974, para fundar o Clube de Dirigentes de Empresas Imobiliárias (CDEI), nasciam os primeiros passos para a união corporativa do mercado imobiliário mineiro. Só o espírito visionário desses empreendedores poderia prever que ali nascia uma entidade que iria consolidar esse mercado e dar representatividade às suas centenas de associadas que viriam durante os anos.</span></p><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;padding:0pt 0pt 8pt 0pt;"><span style="font-size: 14px; font-family: &quot;Open Sans&quot;, sans-serif; color: rgb(112, 113, 115); background-color: transparent; font-weight: 400; font-style: normal; font-variant: normal; text-decoration: none; vertical-align: baseline; white-space: pre-wrap;">Em 1991 a entidade transformou-se na Câmara do Mercado Imobiliário de Minas Gerais (CMI/MG), e hoje representa cerca de 320 empresas dos segmentos de administração de imóveis, administração de condomínios, corretagem, incorporação e loteamento. Graças ao trabalho desenvolvido ao longo desses anos, a CMI/MG ocupa uma posição de liderança entre as entidades do mercado imobiliário nacional, sendo considerada a maior do país em termos de contribuição espontânea.</span></p><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;padding:0pt 0pt 8pt 0pt;"><span style="font-size: 14px; font-family: &quot;Open Sans&quot;, sans-serif; color: rgb(112, 113, 115); background-color: transparent; font-weight: 400; font-style: normal; font-variant: normal; text-decoration: none; vertical-align: baseline; white-space: pre-wrap;">O Secovi-MG, entidade sindical criada pela CMI/MG em 1995, foi outra conquista decisiva que a entidade alcançou para suas associadas. Se a Câmara resguarda os interesses de suas associadas por meio da intensa participação política, o Secovi-MG confere a legitimidade e a representatividade que ainda faltavam para as suas associadas nos âmbitos municipais, estadual e federal. Como sindicato, o Secovi-MG representa e defende os interesses coletivos das empresas dos segmentos de administração de imóveis, corretagem, incorporação e loteamento.</span></p><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;padding:0pt 0pt 8pt 0pt;"><span style="font-size: 14px; font-family: &quot;Open Sans&quot;, sans-serif; color: rgb(112, 113, 115); background-color: transparent; font-weight: 400; font-style: normal; font-variant: normal; text-decoration: none; vertical-align: baseline; white-space: pre-wrap;">O Secovi-MG reúne cinco décadas de excelência de serviços prestados ao mercado imobiliário, uma vez que herda toda abrangência e credibilidade conquistadas pela CMI/MG. Vários projetos estão sendo implantados em curto prazo para aumentar a representatividade do setor imobiliário, estimular o crescimento das empresas e dos profissionais, oferecer serviços a preços competitivos e, ainda, promover a valorização da categoria.</span></p><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;padding:0pt 0pt 8pt 0pt;"><span style="font-size: 14px; font-family: &quot;Open Sans&quot;, sans-serif; color: rgb(112, 113, 115); background-color: transparent; font-weight: 400; font-style: normal; font-variant: normal; text-decoration: none; vertical-align: baseline; white-space: pre-wrap;">É por tudo isso que o mercado imobiliário mineiro pode se orgulhar de ter uma entidade à altura de seus representantes, pronta para defender seus direitos, lutar pelas suas bases e garantir sua integridade por muito mais tempo. Venha você também fazer parte da CMI/Secovi-MG. Afinal, o setor nunca esteve em mãos tão qualificadas.</span></p><p><span id="docs-internal-guid-a8184e2a-7fff-6575-a7b6-b1c729a7870d"><br><br></span></p>        </div>
+
+            </div>
+</section>
+<!-- Conteúdo -->
+
+<!-- Rodapé -->
+<footer>
+    <div class="base">
+
+        <!-- Sobre a CMI Secovi MG -->
+        <div class="col-md-3 col-sm-3 col-xs-12">
+            <h4>CMI Secovi MG</h4>
+            <ul>
+                                    <li><i class="fa fa-phone"></i> <span class="telefone">3132437555</span></li>
+                                                                        <li><i class="fa fa-envelope"></i> atendimento@secovimg.com.br</li>
+                                                        <li><i class="fa fa-home"></i> Rua Sergipe, 1000 - Belo Horizonte                        - MG<br/>CEP 30130-174</li>
+                                </ul>
+            <div class="wrap_social_footer">
+                <a target="_blank" href="https://www.facebook.com/CMISECOVIMG/timeline"><i class="fa fa-facebook-square"></i></a>
+                <a target="_blank" href="https://www.instagram.com/cmi_secovimg/"><i class="fa fa-instagram"></i></a>
+                                <a target="_blank" href="#"><i class="fa fa-twitter"></i></a>
+            </div>
+            <a href="http://secovis.com.br/" target="_blank">
+                <img src="https://www.secovimg.com.br/imagens/logo-secovis-brasil.png" class="logo-secovis-brasil">
+            </a>
+        </div>
+        <!-- End Sobre a CMI Secovi MG -->
+
+        <!-- Mapa do site -->
+        <div class="col-md-9 col-sm-9 col-xs-12">
+            <h4>Mapa do site</h4>
+            <div class="menu_footer">
+                <ul>
+                    <div class="width_100">
+                        <li class="margin-bottom-10" style="height: auto;"><a href="https://www.secovimg.com.br/"><i class="fa fa-angle-double-right"></i> HOME</a></li>
+                        <li class="margin-bottom-10" style="height: auto;"><a href="https://www.secovimg.com.br/data-secovi.php"><i class="fa fa-angle-double-right"></i> DATA SECOVI</a></li>
+                        <li class="margin-bottom-10" style="height: auto;"><a href="https://www.secovimg.com.br/contato.php"><i class="fa fa-angle-double-right"></i> CONTATO</a></li>
+                    </div>
+                    <li>
+                        CMI MG
+                        <ul>
+                            <li><a href="https://www.secovimg.com.br/cmi-institucional.php"><i class="fa fa-angle-double-right"></i> INSTITUCIONAL</a></li>
+                            <li><a href="https://www.secovimg.com.br/eventos.php"><i class="fa fa-angle-double-right"></i> EVENTOS</a></li>
+                            <li><a href="https://www.secovimg.com.br/cmi-diretoria.php"><i class="fa fa-angle-double-right"></i> DIRETORIA</a></li>
+                            <li><a href="https://www.secovimg.com.br/cmi-ex-presidentes.php"><i class="fa fa-angle-double-right"></i> EX PRESIDENTES</a></li>
+                            <li><a href="https://www.secovimg.com.br/cmi-beneficios.php"><i class="fa fa-angle-double-right"></i> BENEFÍCIOS</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        SECOVI MG
+                        <ul>
+                            <li><a href="https://www.secovimg.com.br/secovi-institucional.php"> <i class="fa fa-angle-double-right"></i>INSTITUCIONAL</a></li>
+                            <li><a href="https://www.secovimg.com.br/secovi-diretoria.php"><i class="fa fa-angle-double-right"></i> DIRETORIA</a></li>
+                            <li><a href="https://www.secovimg.com.br/secovi-ex-presidentes.php"><i class="fa fa-angle-double-right"></i> EX PRESIDENTES</a></li>
+                            <li><a href="https://www.secovimg.com.br/secovi-servicos.php"><i class="fa fa-angle-double-right"></i> BENEFÍCIOS</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        ASSUNTOS SINDICAIS
+                        <ul>
+                            <li><a href="https://www.secovimg.com.br/assuntos-sindicais-contribuicoes.php"><i class="fa fa-angle-double-right"></i> CONTRIBUIÇÕES</a></li>
+                            <li><a href="https://www.secovimg.com.br/assuntos-sindicais-convencoes-coletivas.php"><i class="fa fa-angle-double-right"></i> CONVENÇÕES COLETIVAS</a></li>
+                            <li><a href="https://www.secovimg.com.br/assuntos-sindicais-tabelas-calculo.php"><i class="fa fa-angle-double-right"></i> TABELAS DE CALCULO</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        UNISECOVI
+                        <ul>
+                            <li><a href="https://www.secovimg.com.br/unisecovi-institucional.php"><i class="fa fa-angle-double-right"></i> SOBRE</a></li>
+                            <li><a href="https://www.secovimg.com.br/unisecovi-inscricoes.php"><i class="fa fa-angle-double-right"></i> INSCRIÇÕES</a></li>
+                            <li><a href="https://www.secovimg.com.br/unisecovi-corpo-docente.php"><i class="fa fa-angle-double-right"></i> CORPO DOCENTE</a></li>
+                            <li><a href="https://www.secovimg.com.br/unisecovi-galeria-de-cursos.php"><i class="fa fa-angle-double-right"></i> GALERIA DE CURSOS</a></li>
+                            <li><a href="https://www.secovimg.com.br/unisecovi-curso-tti.php"><i class="fa fa-angle-double-right"></i> CURSO TTI</a></li>
+                            <li><a href="https://www.secovimg.com.br/unisecovi-curso-ead.php"><i class="fa fa-angle-double-right"></i> CURSO EAD</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        PQEX
+                        <ul>
+                            <li><a href="https://www.secovimg.com.br/pqex-sobre.php"><i class="fa fa-angle-double-right"></i> SOBRE</a></li>
+                            <li><a href="https://www.secovimg.com.br/pqex-regulamento.php"><i class="fa fa-angle-double-right"></i> REGULAMENTO</a></li>
+                            <li><a href="https://www.secovimg.com.br/pqex-ranking.php"><i class="fa fa-angle-double-right"></i> RANKING</a></li>
+                                                        <li><a href="https://www.secovimg.com.br/pqex-empresas-certificadas.php?ano=2025"><i class="fa fa-angle-double-right"></i> EMPRESAS CERTIFICADAS</a></li>
+                            <li><a href="https://www.secovimg.com.br/pqex-seja-patrocinador.php"><i class="fa fa-angle-double-right"></i> SEJA PATROCINADOR</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- End Mapa do site -->
+
+    </div>
+</footer>
+<!-- End Rodapé -->
+
+<!-- Barra desenvolvido -->
+<div class="barra_desenvolvido">
+    <div class="base">
+        <div class="col-md-8 col-sm-12 col-xs-12">
+            Copyright © 2018 - SecoviMG Todos os direitos reservados.
+        </div>
+        <div class="col-md-4 col-sm-12 col-xs-12">
+            <span>Desenvolvido por</span> <a href="http://universalsoftware.com.br/" target="_blank"><img src="https://www.secovimg.com.br/imagens/logo_blue_green.png" class="img_desenvolvido" width="90" height="30" border="0"></a>
+        </div>
+    </div>
+</div>
+<!-- End Barra desenvolvido -->
+
+<!-- JS -->
+<script type="text/javascript" src="https://www.secovimg.com.br/assets/plugins/jquery-1.10.2.min.js"></script>
+<script type="text/javascript" src="https://www.secovimg.com.br/assets/plugins/jquery-migrate-1.2.1.min.js"></script>
+<script type="text/javascript" src="https://www.secovimg.com.br/assets/plugins/bootstrap/js/bootstrap.min.js"></script>
+<script src="https://www.secovimg.com.br/assets/plugins/sky-forms/version-2.0.1/js/jquery.maskedinput.min.js"></script>
+<script type="text/javascript" src="https://www.secovimg.com.br/assets/js/app.js"></script>
+<!-- End JS -->
+
+<!--[if lt IE 9]>
+<script src="assets/plugins/respond.js"></script>
+<![endif]-->
+
+
+<script type="text/javascript">
+    $('#show_side_menu').on('click', function() {
+        $('#side_menu').toggleClass('push_side_menu_left');
+    });
+
+    $("#dropdown_cmi li a").on("click", function (e) {
+        //allow links to be followed if they don't have a sub-menu
+        if ( !$(this).parent().has("ul").length ) { return; }
+
+        //we have a sub-menu, so stop the link from being followed
+        e.preventDefault();
+
+        if(!$(this).hasClass("open")) {
+            //we need to know which 'level' we're on
+            var currentLevel = $(this).closest('ul')
+            $("li ul", currentLevel).slideUp(350);
+            $("li a", currentLevel).removeClass("open");
+
+            // open our new menu and add the open class
+            $(this).next("ul").slideDown(350);
+            $(this).addClass("open");
+        } else {
+            $(this).removeClass("open");
+            $(this).next("ul").slideUp(350);
+        }
+    });
+
+    $("#dropdown_secovi li a").on("click", function (e) {
+        //allow links to be followed if they don't have a sub-menu
+        if ( !$(this).parent().has("ul").length ) { return; }
+
+        //we have a sub-menu, so stop the link from being followed
+        e.preventDefault();
+
+        if(!$(this).hasClass("open")) {
+            //we need to know which 'level' we're on
+            var currentLevel = $(this).closest('ul')
+            $("li ul", currentLevel).slideUp(350);
+            $("li a", currentLevel).removeClass("open");
+
+            // open our new menu and add the open class
+            $(this).next("ul").slideDown(350);
+            $(this).addClass("open");
+        } else {
+            $(this).removeClass("open");
+            $(this).next("ul").slideUp(350);
+        }
+    });
+
+    $("#dropdown_sindical li a").on("click", function (e) {
+        //allow links to be followed if they don't have a sub-menu
+        if ( !$(this).parent().has("ul").length ) { return; }
+
+        //we have a sub-menu, so stop the link from being followed
+        e.preventDefault();
+
+        if(!$(this).hasClass("open")) {
+            //we need to know which 'level' we're on
+            var currentLevel = $(this).closest('ul')
+            $("li ul", currentLevel).slideUp(350);
+            $("li a", currentLevel).removeClass("open");
+
+            // open our new menu and add the open class
+            $(this).next("ul").slideDown(350);
+            $(this).addClass("open");
+        } else {
+            $(this).removeClass("open");
+            $(this).next("ul").slideUp(350);
+        }
+    });
+
+    $("#dropdown_unisecovi li a").on("click", function (e) {
+        //allow links to be followed if they don't have a sub-menu
+        if ( !$(this).parent().has("ul").length ) { return; }
+
+        //we have a sub-menu, so stop the link from being followed
+        e.preventDefault();
+
+        if(!$(this).hasClass("open")) {
+            //we need to know which 'level' we're on
+            var currentLevel = $(this).closest('ul')
+            $("li ul", currentLevel).slideUp(350);
+            $("li a", currentLevel).removeClass("open");
+
+            // open our new menu and add the open class
+            $(this).next("ul").slideDown(350);
+            $(this).addClass("open");
+        } else {
+            $(this).removeClass("open");
+            $(this).next("ul").slideUp(350);
+        }
+    });
+
+    $("#dropdown_pqex li a").on("click", function (e) {
+        //allow links to be followed if they don't have a sub-menu
+        if ( !$(this).parent().has("ul").length ) { return; }
+
+        //we have a sub-menu, so stop the link from being followed
+        e.preventDefault();
+
+        if(!$(this).hasClass("open")) {
+            //we need to know which 'level' we're on
+            var currentLevel = $(this).closest('ul')
+            $("li ul", currentLevel).slideUp(350);
+            $("li a", currentLevel).removeClass("open");
+
+            // open our new menu and add the open class
+            $(this).next("ul").slideDown(350);
+            $(this).addClass("open");
+        } else {
+            $(this).removeClass("open");
+            $(this).next("ul").slideUp(350);
+        }
+    });
+
+    function cmi_toggle() {
+        if($("#cmi_icon").hasClass("fa-angle-down")){
+            $('#cmi_icon').removeClass('fa-angle-down');
+            $('#cmi_icon').addClass('fa-angle-up');
+        }else{
+            $('#cmi_icon').removeClass('fa-angle-up');
+            $('#cmi_icon').addClass('fa-angle-down');
+        }
+    }
+
+    function secovi_toggle() {
+        if($("#secovi_icon").hasClass("fa-angle-down")){
+            $('#secovi_icon').removeClass('fa-angle-down');
+            $('#secovi_icon').addClass('fa-angle-up');
+        }else{
+            $('#secovi_icon').removeClass('fa-angle-up');
+            $('#secovi_icon').addClass('fa-angle-down');
+        }
+    }
+
+    function sindical_toggle() {
+        debugger;
+        if($("#sindical_icon").hasClass("fa-angle-down")){
+            $('#sindical_icon').removeClass('fa-angle-down');
+            $('#sindical_icon').addClass('fa-angle-up');
+        }else{
+            $('#sindical_icon').removeClass('fa-angle-up');
+            $('#sindical_icon').addClass('fa-angle-down');
+        }
+    }
+
+    function unisecovi_toggle() {
+        if($("#unisecovi_icon").hasClass("fa-angle-down")){
+            $('#unisecovi_icon').removeClass('fa-angle-down');
+            $('#unisecovi_icon').addClass('fa-angle-up');
+        }else{
+            $('#unisecovi_icon').removeClass('fa-angle-up');
+            $('#unisecovi_icon').addClass('fa-angle-down');
+        }
+    }
+
+    function pqex_toggle() {
+        if($("#pqex_icon").hasClass("fa-angle-down")){
+            $('#pqex_icon').removeClass('fa-angle-down');
+            $('#pqex_icon').addClass('fa-angle-up');
+        }else{
+            $('#pqex_icon').removeClass('fa-angle-up');
+            $('#pqex_icon').addClass('fa-angle-down');
+        }
+    }
+
+    $(document).ready(function() {
+        $('.telefone').text(function(i, text) {
+            return text.replace(/(\d{2})(\d{4})(\d{4})/, '($1) $2-$3');
+        });
+        $('.celular').text(function(i, text) {
+            return text.replace(/(\d{2})(\d{5})(\d{4})/, '($1) $2-$3');
+        });
+    });
+</script>
+
+</body>
+
+
+
+</html>
